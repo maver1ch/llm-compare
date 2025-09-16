@@ -1,0 +1,2638 @@
+﻿image,openai_result,gemini_result,openai_input_tokens,openai_output_tokens
+Bad10_bottom.jpg,"a) 1984 ; 1978 ; 1952 ; 1942  
+
+b) 1452 002 ; 1245 200 ; 5451 ; 5236  
+
+Bài 2  
+
+a) 8 315  
+
+b) 123  
+
+d) 3000  
+
+Bài 1","a) 1984; 1978; 1952; 1942
+b) 1452002; 1245200; 5451; 5236
+Bài 2
+a) 7558315
+b) 123
+c) + 1643
+d) 3000
+Bài 1",3054,67
+Bad10_top.jpg,"```markdown
+Bài 3  
+a) 1942 ; 1952 ; 1978 ; 1984 ;
+```","Thứ ngày
+Bài 3
+a) $1942; 1952; 1978; 1984|$",2905,27
+Bad11_bottom.jpg,"```markdown
+b) 9,5  
+c) 10  
+Thiếu: 2 bài 5 ; bài 7  
+```","b) 9,5
+c) 10
+Thiếu: 2 bài 5; bài 7",3014,29
+Bad11_top.jpg,"```markdown
+Bổ sung  
+Bài 4  
+a) 9  
+```","$$ 2A = 2021^1 + 2022^1 + ... + $$
+Bổ sung
+Bài 4
+a) 109",2802,18
+Bad12_part1.jpeg,"mà đề bài $(x-3)^{2020} + (2y+6)^{2022} \leq 0$  
+$\Rightarrow (x-3)^{2020} + (2y+6)^{2022} = 0$  
+
+$\Rightarrow \begin{cases} 
+(x-3)^{2020} = 0 \\ 
+2y + 6 = 0 
+\end{cases} = \begin{cases} 
+x = 3 \\ 
+y = -6/2 
+\end{cases}$  
+
+thay $x = 3; y = -\frac{6}{2}$  thì $M = x^2 + 11xy - 2y^2 = 90$","Thứ ngày tháng năm
+mà đề bài $(x-3)^{2020} + (2y+6)^{2022} \le 0$
+$\Rightarrow (x-3)^{2020} + (2y+6)^{2022} = 0$
+$\Rightarrow \begin{cases} x-3=0 \\ 2y+6=0 \end{cases} \Rightarrow \begin{cases} x=3 \\ y=-6/2 \end{cases}$
+thay $x=3; y=\frac{-6}{2}$ thì $M = x^2+11xy-2y^2$
+$= 90$",3030,161
+Bad12_part2.jpeg,"```markdown
+Câu hỏi 3  
+a)  
+Ta có 3at + bt 2u = 0 => 3a + 2c = -b  
+Q(1) = a + b + c  
+Q(-2) = -4a - 2b + c  
+=>  
+\[
+\begin{cases}
+Q(1) = a + c - (3a + 2c) = -(2a + c) \\
+Q(-2) = 4a + c + 2c 3a + 2c = 5(2a + c)
+\end{cases}
+\]  
+=> 5a(1) + a(-2) = 0  
+=> a(-2) = 5a(1)
+```","```markdown
+Cái Bài 3
+a)
+Ta có $3a+b+2c=0 \Rightarrow 3a+2c=-b$
+$Q(1)=a+b+c$
+$Q(-2)=4a-2b+c$
+$\Rightarrow \left\{
+\begin{array}{l}
+Q(1)-a+c-(3a+2c)=-(-2a+c) \\
+Q(-2)=4a+c+2(3a+2c)=5(2a+c)
+\end{array}
+\right.$
+$\Rightarrow 5Q(1)+Q(-2)=0$
+$\Rightarrow Q(-2)=5Q(1)$
+```",3030,165
+Bad12_part3.jpeg,"```markdown
+khi đó Q(7).Q(4) = Q(7). [5a(7)]  
+= 5 [a(7)]² ≤ 0 (đpcm)  
+
+Q(7) = 7²a + 7b + c  
+Q(4) = 1 6a + 4b + c  
+=> Q(7) - Q(4) = 3 2a + 3b = 20 75
+```","khi đó $Q(1).Q(2)=Q(1).[-5Q(1)]$
+$=5[Q(1)]^2 \le 0 (dpcm)$
+$Q(7)=7^2a+7b+c$
+$Q(4)=16a+4b+c$
+$Q(7)-Q(4)=33a+3b=2025$",3035,103
+Bad14_bottom.jpg,"Bài 4  
+a) $D = \{$ thức ăn thừa, rau quả, vỏ trái cây, vỏ trứng $\}$  
+b) $P = \{$ chai nhựa, giấy, đồ dùng có thể sửa chữa hoặc chứa nước $\}$  
+c) Không thuộc; tập hợp các chất thải nguy hại","a) $M = \{6; 7; 8; 9; 10; 11\}$
+b) $Q = \{14; 16; 18; 20\}$
+Bài 4
+a) $D = \{$ thức ăn thừa, rau quả, vỏ trái cây, vỏ trứng
+b) $B = \{$ chai nhựa, giấy, đồ dùng có thể sửa chữa hoặc
+sửa chữa
+c) Không thuộc: tập hợp các chất thải nguy hại
+Bài 1
+25/08/2025 17:52",3035,71
+Bad14_top.jpg,"```markdown
+BTVN  
+Bài 2  
+a) A = { Xuân ; hạ ; thu ; đông }  
+
+b) B = { 0 ; 1 ; 2 ; 3/2 ; 4 ; 5 ; 6 }  
+
+c) C = { 5k | k ∈ N, 1 ≤ k ≤ 10 }
+```","Thứ ngày
+BTVN
+Bài 1
+a) $A = \{ \text{Xuân} ; \text{hạ} ; \text{thu} ; \text{đông} \}$
+b) $B = \{ 0 ; 1 ; 2 ; 3 ; 4 ; 5 ; 6 \}$
+c) $C = \{ 5K | K \in N, 1 \le K \le 10 \}$",3009,80
+Bad15_part1.jpg,"```markdown
+Tờ 1  
+
+Khánh Vân 9A  
+
+I, Trắc nghiệm  
+Câu 1  3B  2D  3C  
+4e  5C  
+
+II, Tự luận  
+Bài 1  
+a) (3x - 1)(7 - 4x) = 0  
+3x - 1 = 0 hoặc 7 - 4x = 0  
+```","Tờ 1
+Khánh Vân 9A.
+I, Trắc nghiệm.
+Câu 15B
+4C
+II, Tự luận
+Bài 1
+a) $(3x - 1)(7 - 4x) = 0$
+$3x - 1 = 0$ hoặc $7 - 4x = 0$",3074,96
+Bad15_part2.jpg,"```markdown
+3x = 1    hoặc    -6x = -12  
+
+x = 1/3    hoặc    x = 1/2  
+
+b)  x² - 3x = 2x - 6  
+
+x(x - 3) = 2(x - 3)  
+```","$3x = 1$ hoặc $-4x = -2$  
+Vậy $x = 1/3$ hoặc $x = 1/2$.
+
+b) $x^2 - 3x = 2x - 6$  
+$x(x - 3) = 2(x - 3)$",2387,67
+Bad15_part3.jpg,"```markdown
+$x(x-3) - 2(x-3) = 0$  
+
+$(x-2)(x-3) = 6$  
+
+$x - 2 = 0$ hoặc $x - 3 = 0$  
+
+Vậy $x = 2$ hoặc $x = 3$  
+
+e) $x^2 - 3x = 6$  
+
+d) $\dfrac{x+2}{x-2} - \dfrac{5}{x} = \dfrac{8}{x-2} - 2x$
+```","$x(x-3)-2(x-3)=0$
+$(x-2)(x-3)=0$
+$x-2=0$ hoặc $x-3=0$
+Vậy $x=2$ hoặc $x=3$
+
+c) $x^2-3x=8$
+d) $\frac{x+2}{x-2}-\frac{5}{x}=\frac{8}{x^2-2x}$",3067,123
+Bad16_bottom.png,"```markdown
+$x^2 + 7x - 5x - 10 = 8$
+```","$$
+x^2 + (2x - 5x - 10) = 8
+$$",2076,22
+Bad16_top.png,"```markdown
+$\dfrac{(x+2)x}{(x-2)x}$  $\dfrac{5(x-2)}{x(x-2)}$  $= \dfrac{8}{x^2 - 2x}$
+
+$x^2 + 2x - \dfrac{5x - 16}{x^2 - 2x} = \dfrac{8}{x^2 - 2x}$
+```","$$
+\frac{(x+2)x}{(x-2)x} - \frac{5(x-2)}{x(x-2)} = \frac{8}{x^2-2x}
+$$
+$$
+\frac{x^2+2x}{x^2-2x} - \frac{5x-10}{x^2-2x} = \frac{8}{x^2-2x}
+$$",2387,97
+Bad17_bottom.png,"$x < \dfrac{4}{-2}$  
+
+Vậy $x = -2$","$$x < \frac{4}{-2}$$
+
+Vậy $x = -2$",3067,20
+Bad17_top.png,"```markdown
+Bài 2:  
+a) $-2x - 4 > 0$  
+$-2x > 4$
+```","Bái 2:
+a) $-2x - 4 > 0$
+$-2x > 4$",3067,32
+Bad18_bottom.png,"```markdown
+3x - 6 - 2x ≤ 3x + 12  
+
+3x - 2x - 3x ≤ 12 + 6  
+
+-2x ≤ 18  
+
+x ≥ -9  
+```","$$3x - 6 - 2x \le 3x + 12$$
+$$3x - 2x - 3x \le 12 + 6$$
+$$-2x \le 18$$
+$$Vậy \quad x \ge -9$$",2986,50
+Bad18_top.png,"```markdown
+b) 3x - 1(6 + 2x) ≤ 3(x + 9)
+```",b) $3x - 16 + 2x \le 3(x+4)$,2905,27
+Bad19_bottom.png,"```markdown
+3(2x + 1) + 20 < (13x + 13)2  
+6x + 3 + 20 < (6x + 26)  
+6x - 6x < 26 - 3 - 20  
+
+Vậy bất phương trình có vô số nghiệm
+```","20 20 20
+$3(2x+1) + 20 < (3x+13)2$  Vậy bất phương trình
+$6x+3+20 < 6x+26$  có vô số nghiệm
+$6x-6x < 26-3-20$
+Just write it",2698,68
+Bad19_top.png,"```markdown
+c)  
+$\dfrac{3(x+1)}{20} + 1 < \dfrac{3x + 13}{10}$  
+
+$3(x+1) + 20 < (3x + 13) 2$  
+
+$0 < 3$ (luôn đúng với mọi $x$)
+```","e) $3(2x+1) + 1 < \frac{3x+13}{10}$
+$$ \frac{3(2x+1)}{20} + 1 < \frac{3x+13}{10} $$
+$$ 3(2x+1) + 20 < 2(3x+13) $$
+$$ 6x+3+20 < 6x+26 $$
+$$ 6x+23 < 6x+26 $$
+$$ 0x < 3 \text{ (luôn đúng với mọi x)} $$",2076,73
+Bad1_part1.jpeg,"```markdown
+Bài 2  
+a)  N = (3x² - 4xy) = 5x² + 7xy - 2y²  
+
+Rút gọn  
+N = 3x² - 4xy = 5x² - 7xy - 2y² = 7 3x² - 4xy + 2y² = 0  
+=> -2x - 11xy + 2y = 0 => N = 5x² + 7xy - 2y  
+
+Bài 3 a) Cho Q(x) = ax² + bx + c, a ∈ N*  
+=> Q(7) - Q(4) = 20,5
+```",Date . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,3074,158
+Bad1_part2.jpeg,"```markdown
+Q(cm) - Q(cn) = a(m² - n²) + b(m - n) = a(m+n)  
+(m-n) + b(m-n) => Q(7) - Q(4) = a(7+4)(3) + 3b  
+= 33a + 3b = 2025  
+chia 3:  
+11a + b = 675  
+
+Tx Q(8) - Q(5) = a(13)(-3) + 3b = 39 a + 3b = 3  
+(11a + b) = 3.675 = 2025  
+=> Lại số lẻ  
+
+Bài 2  
+a) Vì lấy 7 hiệu chấm lưg không âm, nên để  
+tốq ≤ 0 khi phân * = 0  
+=> xc - 3 = 0 ⇔ 7c = 3 và 2y tố = 0 => y >= 3  
+```","$Q(m) - Q(N) = a(m^2 - h^2) + b(m-h) = a(m+h)$
+$Cm-h) + b(m-h) => Q(7) - Q(4) = a(7+4)(3) + 3b$
+$= 33a + 3b = 2025$
+Chia 3:
+$11a + b = 675$
+$TX Q(8) - Q(5) = a(13)(-3) + 3b = 39a + 3b = 3$
+$(11a+b) = 3.675 = 2025$
+$\Rightarrow$ là số lẻ
+Bài 2
+b)
+Vì lũy thừa chẵn luôn không âm, nên để
+$tg \le 0$ khi phẫu $* = 0$
+$\Leftrightarrow 7x - 3 = 0 \Leftrightarrow 7x = 3$ và $2y + 6 = 0 \Leftrightarrow y = -3$",2973,213
+Bad1_part3.jpeg,"Thay vào N ta nhận:  
+$N = 5x^2 + 7xy - 2y^2 = 5(9) + 7(3)(-3) - 2(9)$  
+$= 45 - 63 - 18 = -36$  
+
+Bài 3  
+a)  Tui có $3a + b + 2c = 0 \Rightarrow 3a + b + 2c = 0$  
+$\begin{cases} 
+Q(1) = a + b + c \\ 
+Q(-2) = 4a - 2b + c 
+\end{cases} \Rightarrow \begin{cases} 
+Q(1) = a + c - (3a + 2c) = -2a + c \\ 
+Q(2) = 4a + tc + 2(3a + 2c) = 5(2a + c) 
+\end{cases}$","Thay vào N ta có:
+$$ N = 5x^2 + 7xy - 2y^2 > 5(9) + 7(3)(-3) - 2(9) $$
+$$ = 45 - 63 - 18 = -36 $$
+Bài 3
+a) Ta có $3a + b + 2c = 0 \implies 3a + 2c = -b$
+$$ \begin{cases} Q(1) = a + b + c \\ Q(-2) = 4a - 2b + c \end{cases} \implies \begin{cases} Q(1) = a + c - (3a + 2c) \\ Q(-2) = 4a + c + 2(3a + 2c) \end{cases} $$
+$$ 5(2a + c) $$",3074,211
+Bad20_part1.jpeg,"```markdown
+3. 5Q(4) + Q(-2) = 0  
+=> Q(-2) = -5 Q(4)  
+Q(4).Q(-2) = Q(1)  =>  I - 5Q(4) = 48 (cmt)  
+
+Bài 5  
+a) cho $g(x) = \frac{25^x}{25^x + 5^x - 1}$  
+
+Gọi $g(a), g(b) \geq 1$ với a, b = 1  Ta cần chứng minh  
+$x e^x g(x^{1-x}) \geq \frac{g(x) g(1-x)}{25^{1-x} + 5^{1-x} - 1}$
+```","Date . No.
+$$ Q(1) + Q(-2) = 0 $$
+$$ Q(-2) = -5Q(1) $$
+$$ Q(-2) = Q(1) $$
+Khi đó $Q(1) . Q(-2) = Q(1) $$
+$$ [1-3Q(1)] = 4Q(1) $$
+Bài 5
+a) Cho $g(x) = \frac{25^x}{25^x + 5^x + 1}$
+Với $a+b=1$
+Ta cần chứng minh $g(a) + g(b) = 1$
+Xét $g(x) + g(1-x) = \frac{25^x}{25^x + 5^x + 1} + \frac{25^{1-x}}{25^{1-x} + 5^{1-x} + 1}$",3035,169
+Bad20_part2.jpeg,"chỉ có mở rộng mẫu cho 25bc để thấy  
+$$1 \cdot \left( \frac{5^5}{25 - x} \right) + f \left( \frac{1}{25 - x} \right) = 1 - g(25x)$$  
+
+$$\Rightarrow g(x) + g(1 - x) = 1$$  
+
+1) B  
+$$B = g \left( \frac{1}{2020} \right) + g \left( \frac{2}{2020} \right) + \ldots + g \left( \frac{2019}{2020} \right)$$  
+
+Từ 2019 số, mấy cặp đối xứng nhau có dạng  
+$$g \left( \frac{k}{2020} \right) + g \left( 1 - \frac{k}{2020} \right)$$","Chỉ có cơ sở hữu hiệu cho $25^x$ để thấy
+$$ \frac{1}{1 + \left( \frac{5^{1+x}}{25^{5-x}} \right)} + \left( \frac{1}{25^{1-x}} \right) = 1 - g(x) $$
+$$ \Rightarrow g(x) + g(1-x) = 1 $$
+w) B
+$$ B = g\left(\frac{1}{2020}\right) + g\left(\frac{2}{2020}\right) + \dots + g\left(\frac{2019}{2020}\right) $$
+Từ 2019 số, mỗi cặp đối với hàm có dạng",2996,195
+Bad20_part3.jpeg,"```markdown
+Bài 6  
+a)  
+TV³  
+
+$p(x) = Q(x) + Q(1 - x)$  
+thay $x \to 1 - 2x$  
+$p(1 - x - 2x) = Q(1 - 2x) + Q(x) = P(x) - P(1 - x)$
+```","có $100g$ cấp $1$ đến $100g$ mỗi cặp $=1$
+Bài $B = 100g.1 = 100g$
+a)
+TV
+Thay $P(x) = Q(x) + Q(1-x)$
+Thay $x \rightarrow 1-x$
+$P(1-x) = Q(1-x) + Q(x) = P(x)$",2983,79
+Bad21_part1.jpg,"```markdown
+d)  ta có: 5 × -4 = 3m + 2 (-1)  
+Để pt có nghiệm đúng thì  
+3m + 2 ≥ 0  
+3m ≥ -2  
+m ≥ -2/3
+```","d) ta có: $5x - 4 = 3m + 2$ (1)  
+Để pt có nghiệm dương thì  
+$3m + 2 > 0$  
+$3m > -2$  
+$m > \frac{-2}{3}$  
+Vậy",3014,56
+Bad21_part2.jpg,"```markdown
+
+```",10,3113,4
+Bad21_part3.jpg,"```markdown
+15
+```",15,2983,6
+Bad22_part1.jpg,"```markdown
+Khánh Vân 9A  
+
+D, Tự luận  
+Bài 3:  
+a) Ta có: Mảnh vườn của bác An có chiều dài 14m và chiều rộng 12m.  
+Mà bác An dự định xây nhà trên mảnh
+```","Tờ 2
+Khánh Vân 9A
+II, Tự luận.
+Bài 3:
+a) Ta có: Mảnh vườn của bác An có chiều dài 14m
+và chiều rộng 12m.
+Mà bác An dự định xây nhà trên mảnh",3074,63
+Bad22_part2.jpg,"```markdown
+đất ở và chưa một phần làm sân luôn.  
+Theo đề, mảnh đất ở hoặc An xây nhà 100 m².  
+Vì mảnh đất ở xây nhà là hình vuông nên chiều  
+dài cạnh của mảnh đất ở (cạnh nhà) là: $\sqrt{100 m^2} = 10 m$  
+là. Có: Chiều rộng mảnh đất ở là 12 m.  
+=> 12 - x = 10  
+```","đất đỏ và chứa một phần làm sân vườn.
+Theo đề, mảnh đất bác An xây nhà là $100m^2$
+Vì mảnh đất xây nhà là hình vuông nên chiều
+dài cạnh của mảnh đất đó là: $\sqrt{100m} = 10m$
+Ta Có: Chiều rộng mảnh đất là $12m$.
+$\Rightarrow 12 - x = 10$",2698,104
+Bad22_part3.jpg,"```markdown
+b)  Để giá trị biểu thức $2x + 1$ là số dương  
+$\Rightarrow 2x + 1 > 0$  
+$2x > -1$  
+Vậy $x > -\dfrac{1}{2}$
+```","$$ \Rightarrow -x = -2 $$
+$$ Vậy x = 2(m) $$
+$$ b) Để giá trị biểu thức 2x + 1 là số dương $$
+$$ \Rightarrow 2x + 1 > 0 $$
+$$ 2x > -1 $$
+$$ Vậy x > \frac{-1}{2} $$",3067,62
+Bad23_bottom.jpeg,Vậy Q = 8 - Gx(5) = lệ (dpcm),Vậy $Q_8 - Q_{(5)} = l^2(dqcm)$,3074,18
+Bad23_top.jpeg,"```markdown
+Q(x8) = 64a + 8b + c  
+Q(x5) = 25a + 5b + c  
+} => Q(x8) - Q(x5) = 39a + 3b  
+
+= 33a + 3b + 6a  
+= 2025 + 6a  
+
+Do 6a chẵn, 2025 lẻ nên 6a + 2025 = chẵn  
+lẻ = lẻ  
+```","Thứ ngày tháng năm
+$Q(8) = \{64a + 8b + c\}$  
+$Q(5) = \{25a + 5b + c\}$  
+$Q(8) - Q(5) = 39a + 3b$  
+$= 3(13a + b)$  
+$= 2025 + 6a$  
+Do $6a$ chẵn, $2025$ lẻ nên $6a + 2025 = \text{chẵn}$  
+lẻ = lẻ",3113,106
+Bad24_part1.jpg,"```markdown
+Bài 4  
+Gọi $x$ (điểm) là điểm thi môn Toán  
+$y$ (điểm) là điểm thi môn Văn  
+$z$ (điểm) Anh  
+$(x, y, z \geq 0)$  
+
+Để thi vào PCT thì truy bình 3 môn của thí sinh phải ít nhất bằng 8 nên ta có phương trình:  
+$$\frac{x + y + z}{3} \geq 8$$
+```","Bài 6:
+Gọi $x$ (điểm) là điểm thi môn Toán  
+$y$ (điểm) là điểm thi môn Văn  
+$z$ (điểm) Anh  
+$(x; y; z \ge 0)$  
+Để thi vào PCT thì điểm trung bình 3 môn  
+của Thủy phải ít nhất bảy $8$ nên ta có  
+phương trình: $\frac{x+y+z}{3} \ge 8$.",3067,110
+Bad24_part2.jpg,"```markdown
+Mà  
+$x = 9,5$  (gt)  
+$y = 7$  
+
+$\dfrac{9,5 + 7 + z}{3} \geq 8$
+```","Mã $x = 9,5 (gt)$
+$y = 7$
+$\Rightarrow \frac{9,5 + 7 + 2}{3} \ge 8$",2076,47
+Bad24_part3.jpg,"```markdown
+$\dfrac{16,5 + z}{3} \geq \dfrac{29}{3}$
+
+$16,5 + z \geq 29$
+
+$z \geq 7,5$
+
+Vậy điểm số môn Anh tối thiểu mà Hưng phải đạt được là 7,5 điểm.
+```","$$
+\frac{16,5+Z}{3} \ge \frac{24}{3}
+$$
+$$
+16,5+Z \ge 24
+$$
+$$
+Z \ge 7,5
+$$
+Vậy điểm số môn Anh tối thiểu mà Hùng  
+phải đạt được là $7,5$ điểm.",3067,72
+Bad25_part1.jpg,"```markdown
+Bài 5:  
+a) $(2x - 3)^2 (x - 4) = 0$  
+$(2x - 3)(2x - 3)(x - 4) = 0$  
+$2x - 3 = 0$ hoặc $x - 4 = 0$ hoặc $2x - 3 = 0$  
+$2x = 3$ hoặc $x = 4$ hoặc $2x = 3$  
+$x = \frac{3}{2}$ hoặc $x = 4$ hoặc  
+
+Vậy $x = \frac{3}{2}$ hoặc $x = 4$.  
+
+b) $\frac{1}{x-1} - \frac{9x}{x^3 - 1} = \frac{x}{x^2 (x-1)}$
+```","Bài 5:
+a) $(2x - 3)^2 (x - 4) = 0$
+$(2x - 3)(2x - 3)(x - 4) = 0$
+$2x - 3 = 0$ hoặc $x - 4 = 0$ hoặc $2x - 3 = 0$
+$2x = 3$ hoặc $x = 4$ hoặc $2x = 3$
+$x = 3/2$ hoặc $x = 4$ hoặc $x = 3/2$
+Vậy $x = 3/2$ hoặc $x = 4$.
+
+b) $\frac{1}{x - 1} - \frac{4x}{x^3 - 1} = \frac{x}{x^2 + x - 1}$",3067,186
+Bad25_part2.jpg,"```markdown
+10
+```",10:,2283,6
+Bad25_part3.jpg,"```markdown
+
+```","15
+20
+Just write it",3029,4
+Bad26_part1.jpg,"```markdown
+Gọi $x,y$ là giá tiền niêm yết của chiếc ba lô và chiếc  
+máy tính cầm tay là $x,y$ (nghìn đồng; $x,y > 0$)  
+Tổng giá tiền niêm yết là 885 nghìn đồng nên ta có:  
+$$
+x + y = 885 \quad (1)
+$$  
+Giá tiền của 2 món đồ sau khi được giảm giá là:  
+$$
+(x - 0,25x) + (y - 0,2y) = 682
+$$  
+$$
+0,75x + 0,8y = 682 \quad (2)
+$$  
+Từ (1) và (2) ta có hệ:  
+$$
+\begin{cases}
+x + y = 885 \quad (1) \\
+0,75x + 0,8y = 682 \quad (2)
+\end{cases}
+$$
+```","Thứ ... ngày ... tháng
+Gọi $x, y$ là giá tiền niêm yết của chiếc ba lô và chiếc
+máy tính cầm tay là $x, y$ (nghìn đồng; $x, y > 0$)
+Tổng giá tiền niêm yết là 885 nghìn đồng nên ta có:
+$$x + y = 885 \quad (1)$$
+Giá tiền của 2 món đồ sau khi được giảm giá là:
+$$(x - 0,25x) + (y - 0,2y) = 682$$
+$$0,75x + 0,8y = 682 \quad (2)$$
+Từ (1) và (2) ta có hệ: $\begin{cases} x + y = 885 \quad (1) \\ 0,75 + 0,8y = 682 \quad (2) \end{cases}$
+Nhân từng vế PT(1) cho 0,75 ta được:",3082,208
+Bad26_part2.jpg,"PT (2) giữ nguyên:  
+Trừ (2) với (2) PT ta được:  
+
+Thế y = 365 vào PT (1) ta được:  
+$0,75x + 0,75y = 661,75$  
+$0,75x + 0,8y = 682$  
+$-0,05y = -18,25$  
+$y = 365$  
+$x + 365 = 885$  
+$x = 520$ (net)","$0,75x + 0,75y = 669,75$
+PT (2) giữ nguyên: $0,75x + 0,8y = 682$
+Trừ từng vế 2PT ta đc: $-0,05y = -12,25$
+$y = 365$ (sp)
+Thế $y = 365$ vào PT (1) ta đc: $x + 365 = 885$
+$x = 520$ (quýt)",3009,108
+Bad26_part3.jpg,"```markdown
+Bài 2 - ĐL 2023
+
+Gọi $x, y$ là số tiền đầu bình đầu tư vào mỗi khoản  
+( triệu đồng; $x, y > 0$ )  
+
+Vì bài Bình có vốn là 800 triệu đồng nên ta có PT:  
+$x + y = 800$ (triệu đồng) (1)  
+
+Số tiền lời bài Bình nhận được khi đầu tư là:  
+$0,06x + 0,1y = 66$ (triệu đồng) (2)
+```","Câu 2: ĐL 2025
+Gọi $x, y$ là số tiền bác Bình đầu tư vào mỗi khoản:
+(triệu đồng; $x, y > 0$)
+Vì bác Bình có vốn là 800 triệu đồng nên ta có PT:
+$x + y = 800$ (triệu đồng) (1)
+Số tiền lãi bác Bình nhận được khi đầu tư là:
+$0,06x + 0,1y = 66$ (triệu đồng) (2)",3082,117
+Bad27_part1.jpg,"```markdown
+điều (1) và (2) tạo off PT :  x + y = 866 (triệu đ
+
+$$
+\begin{cases}
+x + y = 800 (1) \\
+0,06x + 0,1y = 66 (2)
+\end{cases}
+$$
+
+Nhiệm từng về pt (1) cho 0,06 x + u được,
+```","Thứ ........ ngày ........ tháng ........
+từ (1) và (2) ta có PT: $1,06x + 1,1y = 866$
+$$
+\begin{cases}
+x + y = 800 \quad (1) \\
+0,06x + 0,1y = 66 \quad (2)
+\end{cases}
+$$
+Nhân từng vế PT(1) cho $0,06$ ta được:",3103,90
+Bad27_part2.jpg,"0,06x + 0,06y = 48  
+
+PT (2) giữ nguyên: 0,06x + 0,1y = 66  
+
+Trừ từng vế 2 PT ta đc: -0,04y = -18  
+
+Thế y = 400 vào PT (1) ta đc: x + 400 = 800  
+
+x = 400 (triệu đồng)  
+
+Câu 3: ĐH 2025  
+
+Gọi giá trị niêm yết của TV và tủ lạnh là x, y  
+
+(triệu đồng; x, y > 0)  
+
+Tổng giá tiền niêm yết là 25 triệu đồng nên ta có PT  
+
+$$x + y = 25 \quad (1)$$","$$0,06x + 0,06y = 48$$
+$$0,06x + 0,1y = 66$$
+PT (2) giữ nguyên: $0,06x + 0,1y = 66$
+Trừ từng vế 2PT ta đc: $-0,04y = -18$
+$$y = 400 \text{ (triệu đ)}$$
+Thế $y = 400$ vào PT (1) ta đc: $x + 400 = 800$
+$$x = 400 \text{ (triệu đ)}$$
+Câu 3: BĐ 2025
+Gọi giá tiền niêm yết của TV và tủ lạnh là $x, y$
+(triệu đồng; $x, y > 0$)
+Tổng giá tiền niêm yết là 25 triệu đồng nên ta
+PT $x + y = 25$ (1)",3061,164
+Bad27_part3.jpg,"Giá tiền của 2 món đồ sau khi được giảm giá  
+là:  
+$(x - 0,1x) + (y - 0,2y) = 21$ (2)  
+
+Từ (1) và (2) ta có  
+$0,9x + 0,8y = 21$ (2)  
+
+Từ (1) và (2)  ta có hệ:  
+$\begin{cases} 
+x + y = 25 \quad (1) \\ 
+0,9x + 0,8y = 21 \quad (2) 
+\end{cases}$  
+
+Nhân PT (1) cho 0,8 ta có:  
+$0,8x + 0,8y = 20$  
+
+PT (2) giữ nguyên:  
+$0,9x + 0,8y = 21$  
+
+Trừ từng vế 2 PT với nhau:  
+$0,1y = 1$  
+$y = 10$ (triệu đồng)","Giá tiền của 2 món đồ sau khi được giảm giá  
+là: $(x - 0,1x) + (y - 0,2y) = 21$  
+Từ (1) và $0,9x + 0,8y = 21$ (2)  
+Từ (1) và (2) ta có hpt: $\begin{cases} x + y = 25 (1) \\ 0,9x + 0,8y = 21 (2) \end{cases}$  
+Nhân PT (1) cho 0,9 ta có: $0,9x + 0,9y = 22,5$  
+PT (2) giữ nguyên: $0,9x + 0,8y = 21$  
+Trừ từng vế 2 PT ta được: $0,1y = 1,5$  
+$y = 15$ (triệu đ)  
+$x = 6$  
+$8 = -1$  
+$a = \frac{7}{3}$  
+$-10b = -5$  
+$b = \frac{1}{2}$",3082,223
+Bad28_bottom.jpg,"Thế y = 15 vào PT (1) được:  
+$x + \sqrt{15} = 25$  
+
+$x = 10$ (thỏa yêu cầu)","Thứ ...... ngày ...... tháng ......
+Thế $y = 15$ vào $PT(1)$ ta được: $x + 15 = 25$
+$x = 10$ (Con cừu)",2180,37
+Bad28_top.jpg,"```markdown
+Câu 1. (1,0 điểm) 1) Tháng thứ nhất, hai tổ công nhân A và  
+áo sơ mi. Tháng thứ hai, tổ A sản xuất vượt mức  
+nhất do đó cả hai tổ sản xuất được  
+được bao nhiêu áo sơ mi?  
+```","Câu 1. (1,0 điểm) 1) Tháng thứ nhất, hai tổ công nhân A và
+áo sơ mi. Tháng thứ hai, tổ A sản xuất vượt mức
+nhất do đó cả hai tổ sản xuất được
+được bao nhiêu áo sơ",2283,68
+Bad29_part1.jpeg,"```markdown
+1. a) $\dfrac{x+3}{x-3} + \dfrac{x-2}{x} = 2 \implies x \neq 0$  
+$x \neq 3$  
+
+$\dfrac{(x+3)x}{(x-3)x} + \dfrac{(x-2)(x-3)}{(x-3)x} = \dfrac{2(x-3)x}{(x-3)x}$  
+
+$x^2 + 3x + x^2 - 3x - 2x + 6 = 2x^2 - 6x$
+```","Thứ ngày tháng năm
+1 a) $\frac{x+3}{x-3} + \frac{x-2}{x} = 2$  $x \ne 0$
+$x \ne 3$
+$\frac{(x+3)x}{(x-3)x} + \frac{(x-2)(x-3)}{(x-3)x} = \frac{2(x-3)x}{(x-3)x}$
+$x^2+3x + x^2-3x-2x+6 = 2x^2-6x$",3067,137
+Bad29_part2.jpeg,"```markdown
+$9x^2 + 3x + 1$  
+
+$2x^2 + - 2x - 2x^2 + 6x + 6$  
+
+$4x$  
+
+$x$  
+
+$x$  
+
+$= + 6$  
+
+$= - 6$  
+
+$= - \frac{6}{4}$  
+
+$= - \frac{3}{2}$
+```","$$
+x^2 + 3x + 1
+$$
+$$
+2x^2 - 2x - 2x^2 + 6x = -6
+$$
+$$
+4x = -6
+$$
+$$
+x = \frac{-6}{4}
+$$
+$$
+x = \frac{-3}{2}
+$$",2905,90
+Bad29_part3.jpeg,"Đúng với đk $x \neq 0$  
+$x \neq 3$  
+
+Vậy pt trên có nghiệm $x = -\dfrac{3}{2}$","Đúng với đk $x \ne 0$
+$x \ne 3$
+Vậy pt trên có nghiệm $x = \frac{-3}{2}$",3067,39
+Bad2_part1.jpeg,"```markdown
+Thấy $x=4$ vào $x Q(x-3) = (x^2 - 16) Q(x)$ thì  
+$4 Q(4-3) = [4^2 - 16] Q(4)$  
+$4 Q(1) = 0 . Q(4)$  
+$4 Q(1) = 0$  
+$Q(1) = 0$  
+
+Thay $Q(1) = 0$ vào $(*)$ thì:  
+$Q(2) = -15 . 0$  
+$Q(-2) = 0$  
+Vậy $Q(-2) = 0$  
+
+Bài 5  
+a, Cho $g(x) = \frac{25^x}{25^{x+5}}$ CMR, nếu a, b là
+```","Date.................. No..................
+$$
+\text{Nếu thay } x = 4 \text{ vào } Q(x) = (x-3)(x^2-16)Q(x) \text{ thì}
+$$
+$$
+4Q(4-3) = (4^2-16)Q(4)
+$$
+$$
+4Q(1) = 0.Q(4)
+$$
+$$
+4Q(1) = 0
+$$
+$$
+Q(1) = 0
+$$
+$$
+\text{Thay } Q(1) = 0 \text{ vào } (*) \text{ thì:}
+$$
+$$
+Q(-2) = -15.0
+$$
+$$
+Q(-2) = 0
+$$
+$$
+\text{Vậy } Q(-2) = 0
+$$
+Bài 5
+$$
+\text{a, Cho } g(x) = \frac{25^x}{25^x+5} \text{ CMR, nếu } a,b \text{ là}
+$$",3067,180
+Bad2_part2.jpeg,"hai số thỏa mãn $a + b = 1$ thì $g(a) + g(b) = 1$  
+
+Thay $x = a$ thì $g(a) = \frac{25^a}{25^a + 5}$  (1)  
+
+Thay $x = b$ thì $g(b) = \frac{25^b}{25^b + 5}$  
+
+Vì có $a + b = 1$","hai số thỏa mãn $a+b=1$ thì $g(a)+g(b)=1$
+Thay $x=a$ thì $g(a)=\frac{25^a}{25^a+5}$ (1)
+Thay $x=b$ thì $g(b)=\frac{25^b}{25^b+5}$
+Ta có: $a+b=1$",2491,99
+Bad2_part3.jpeg,"```markdown
+$\alpha = 1 - b$  
+Thay $\alpha = 1 - b$ vào (9) ta có:  
+
+$g \, g(a) = \frac{25^{1-b}}{25^{1-b} + 5}$  
+
+$g(a) = \frac{25^{1} 25^{b}}{25 \, 25^{b} + 5}$  
+
+$g(a) = \frac{25^{b}}{25^{b} . (25 \, 25^{b} + 5)} = \frac{25}{25 + 5 \, 25^{b} . 5} = \frac{25}{5 . (25 + 25^{b})}$  
+
+$= \frac{5}{5 + 25^{b}}$
+```","$$a=1-b$$
+Thay $a=1-b$ vào (1) ta có:
+$$g(a)=\frac{25^{1-b}}{25^{1-b}+5}$$
+$$g(a)=\frac{25}{25/25^b+5}$$
+$$g(a)=\frac{25^b}{25^b.(25+25^b)} = \frac{25}{25+5.25^b}$$
+$$=\frac{5}{5+25^b}$$
+AN TOÀN",2973,174
+Bad30_part1.jpeg,"```markdown
+2)  
+Cặp số (2; 1) là nghiệm của hệ pt b.v:  
+Thay $x = 2, y = 1$  
+$\begin{cases} 
+\quad 2 - 1 = 1 \\ 
+\quad 2 + 1 = 3 
+\end{cases}$
+```","Thứ ngày tháng năm
+2)
+Cặp số $(2;1)$ là nghiệm của hpt b.u:
+Thay $x=2, y=1$
+$\begin{cases} 2 \cdot 2 - 1 = 1 \\ 2 + 2 \cdot 1 = 3 \end{cases}$",3095,74
+Bad30_part2.jpeg,"```markdown
+3)  
+$$F = \frac{\cos 60^\circ}{1 + \sin 60^\circ} + \frac{1}{\tan 35^\circ}$$  
+$F = 2$  
+
+4)  
+Gọi $x$ là tg của một  (điều đó 1 mình (đk: $x > 0$  
+```","3)
+$F = \frac{\cos 60^\circ}{1 + \sin 60^\circ} + \frac{1}{\tan 30^\circ}$
+$F = 2$",3113,82
+Bad30_part3.jpeg,"y là tỷ số của vòi 2 (thì đổ 1 mình đựi giờ)  
+
+""Trách bạn kín đáo nhưng khen bạn công khai"".","y là tg của 2 khi đó mình đủ: giờ)
+""Trách bạn kín đáo nhưng khen bạn công khai"".",3067,37
+Bad31_part1.jpeg,"```markdown
+5)  
+Gọi $x$ là số sp xi nghiệp 1 theo lệnh (điều kiện $x > 0$)  
+$y$ là số sp xi nghiệp 2 theo lệnh (điều kiện $y > 0$)  
+Biết rằng theo quy định thì hai xi nghiệp phải làm 300 sp  
+$$x + y = 300$$  
+Biết rằng xi nghiệp 1 làm lỗ 15%, xi nghiệp 2 làm lỗ 10% và làm được 336 sp  
+$$x \cdot 115\% + y \cdot 110\% = 336$$  
+```","Thứ ngày tháng năm
+5)
+Gọi $x$ là sxp xí nghiệp 1 theo kế hoạch ($x,y>0$)
+$y$ là sxp xí nghiệp 2 theo kế hoạch (đ.v: sp)
+Biết rằng theo quy định thì hai xí nghiệp
+phải làm 300sp
+$\Rightarrow x+y=300$
+Biết rằng xn 1 làm lố 15%, xn 2 làm
+lố 10% và làm được 336 sp
+$\Rightarrow (x.115\%)+(y.110\%)=336$",2983,139
+Bad31_part2.jpeg,"Vậy tại cơ hpt:  
+$\begin{cases} 
+x + y = 300 \\ 
+(x \cdot 11,5\%) + (y \cdot 11,0\%) = 33 
+\end{cases}$  
+
+$x = 120$  
+$y = 180$  
+
+Vậy 2 em 2 phải làm theo quy định là","Vậy ta có hpt:
+$$
+\begin{cases}
+x+y=300 \\
+(x.113\%) + (y.110\%) = 336
+\end{cases}
+$$
+$$
+\begin{cases}
+x=120 \\
+y=180
+\end{cases}
+$$
+Vậy xn 2 phải làm theo quy định là",3074,80
+Bad31_part3.jpeg,"180 sp  
+
+""Tài năng để chiến thắng cuộc chơi, nhưng tinh thần đồng đội và sự thông minh mới giành được chức vô địch"".","180 sp
+""Tài năng để chiến thắng cuộc chơi, nhưng tình thần đồng đội  
+và sự thông minh mới giành được chức vô địch"".",3095,30
+Bad32_part1.jpeg,"Hey, các giá trị trên  
+a = 0  b > 0  c > 0 => a + b + c + d ≥ 0  ∀ 0  t  ∈  R =>  
+2c = 0 => (c > 0 => d = 0)  
+
+vậy  a = b = c = d = 0 => a + b + c + d = 0",Date . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,3113,88
+Bad32_part2.jpeg,"Từ trên ta có  
+$P(c_0) = e$ vì các hệ số còn lại đều 0  
+$\Rightarrow P(c) = e$ (là bấy số)  
+Nhưng để cho thêm $P(c_0) = 0$  
+$\Rightarrow$ Hồi số e = 0  
+$\Rightarrow P(c_0) = 0 \Rightarrow \varphi \circ P(c_0^{25}) = P(c_0) = 0$","Từ trên ta có  
+$P(x)=e$ vì các hệ số còn lại đều $\emptyset$  
+$\Rightarrow P(0)=e$ là số  
+Nhưng để cho thêm $P(0)=0$  
+$\Rightarrow$ Vậy số $e=0$  
+$\Rightarrow P(x)=0 \Rightarrow P(P(2025))=P(0)=0$",3095,106
+Bad32_part3.jpeg,"```markdown
+
+```","$$
+\begin{array}{l}
+\text { 1. } \frac{1}{2} \times \frac{1}{3} = \frac{1}{6} \\
+\text { 2. } \frac{1}{2} \times \frac{1}{4} = \frac{1}{8} \\
+\text { 3. } \frac{1}{2} \times \frac{1}{5} = \frac{1}{10} \\
+\text { 4. } \frac{1}{3} \times \frac{1}{4} = \frac{1}{12} \\
+\text { 5. } \frac{1}{3} \times \frac{1}{5} = \frac{1}{15} \\
+\text { 6. } \frac{1}{4} \times \frac{1}{5} = \frac{1}{20} \\
+\text { 7. } \frac{2}{3} \times \frac{1}{4} = \frac{2}{12} = \frac{1}{6} \\
+\text { 8. } \frac{2}{3} \times \frac{1}{5} = \frac{2}{15} \\
+\text { 9. } \frac{2}{3} \times \frac{2}{5} = \frac{4}{15} \\
+\text { 10. } \frac{3}{4} \times \frac{1}{5} = \frac{3}{20} \\
+\text { 11. } \frac{3}{4} \times \frac{2}{5} = \frac{6}{20} = \frac{3}{10} \\",3067,4
+Bad33_part1.jpeg,"```markdown
+c)  
+Chỉ chuyển  
+Biết rằng hai lớp chuyên có 70 học  
+lớp chuyên 5 hs chuyên Toán - ? Chuyên sinh  
+2 lớp = nhau  
+= ? Mỗi lớp đó có 35 học  
+Vì 35 + 35 = 70  
+Vậy bạn đầu chuyên Toán có: 35 + 5 = 40 (học)  
+chuyên Tin có: 35 - 5 = 30 (học)
+```","Thứ ngày tháng năm
+6)
+Lời giải:
+Biết rằng hai lớp chuyên có 70 học sinh.
+Khi chuyển 5 học sinh chuyên Toán sang chuyên Sinh
+2 lớp = nhau
+$\Rightarrow$ Mỗi lớp đó có 35 học sinh
+Vì $35 + 35 = 70$
+Vậy ban đầu chuyên Toán có: $35 + 5 = 40$ (học sinh)
+chuyên Tin có: $35 - 5 = 30$ (học sinh)",2983,104
+Bad33_part2.jpeg,"```markdown
+7)  
+9)  
+k = 200 . t - 3000000
+```","7)  
+9)  
+$$t \cdot 200$$
+$$k = 200 \cdot t - 3000000$$",2283,22
+Bad33_part3.jpeg,"```markdown
+6)  
+Số áo cần phải bán để đủ vốn ban đầu là  
+30000000 : 300000 = 100 (cái)  
+
+c) Số áo cần bán để lời 6000000 là  
+(30000000 + 6000000) : 300000 = 120 (cái)  
+```","b)
+Số áo cần phải bán để đc vốn ban đầu là
+$3000000 : 30000 = 100$ (áo)
+
+c) Số áo cần bán để lãi $6000000$ là
+$(3000000 + 6000000) : 30000 = 120$ (áo)
+
+""Trách bạn kín đáo nhưng khen bạn công khai"".",3067,72
+Bad34_part1.jpeg,"```markdown
+Biểu thức đại số
+
+Bài 3  
+b, Cho biểu thức $Q(x) = ax^2 + bx + c$ ($a \in \mathbb{N}^*$) thỏa mãn  
+$Q(7) - Q(4) = 2025$  
+
+CMR: $Q(8) - Q(5)$  
+
+Giải:  Giả hay $x = 7$ thì $Q(7) = 49a + 7b + c$  
+      Thay $x = 4$ thì $Q(4) = 16a + 4b + c$  
+$\Rightarrow Q(7) - Q(4) = 33a + 3b = 2025$  
+
+Giả hay $x = 8$ thì $Q(8) = 64a + 8b + c$  
+      Thay $x = 5$ thì $Q(5) = 25a + 5b + c$  
+$Q(8) - Q(5) = 39a + 3b -$  
+$Q(8) - Q(5) = 33a + 6a + 3b$
+```","Date...........No...........
+Biểu thức đại số
+Bài 3
+b, Cho biểu thức $Q(x) = ax^2 + bx + c (a \in N)$ thỏa mãn
+$Q(7) - Q(4) = 2025$
+CMR : $Q(8) - Q(5)$
+Giải: Nếu hay $x=7$ thì $Q(7) = 49a + 7b + c$
+Nếu hay $x=4$ thì $Q(4) = 16a + 4b + c$
+$\Rightarrow Q(7) - Q(4) = 33a + 3b = 2025$
+Nếu hay $x=8$ thì $Q(8) = 64a + 8b + c$
+Nếu hay $x=5$ thì $Q(5) = 25a + 5b + c$
+$Q(8) - Q(5) = 39a + 3b$
+$Q(8) - Q(5) = 33a + 6a + 3b$",3074,263
+Bad34_part2.jpeg,"$$
+Q(8) - Q(5) = 2025 + 6a
+$$
+
+Vì 2025 + 6a là số lẻ, 6a là số chẵn  
+$\Rightarrow$ 2025 + 6a là số lẻ  
+
+Vậy $Q(8) - Q(5)$ là số lẻ  
+
+Bài 4:  
+a, Cho biểu thức $Q(x)$ xác định với $x \in \mathbb{R}$ thỏa mãn $Q(x) + 2Q\left(\frac{1}{x}\right) = x^2$  
+
+Thay $x = 2$ vào $x$, $Q(x) - 3$  (phần này bị gạch xóa, bỏ qua)  
+
+$$
+Q(x) + 2Q\left(\frac{1}{x}\right) = x^2
+$$","$Q(8) - Q(5) = 2025 + 6a$
+Vì $2025$ là số lẻ, $6a$ là số chẵn
+$\Rightarrow 2025 + 6a$ là số lẻ
+Vậy $Q(8) - Q(5)$ là số lẻ
+
+Bài 4:
+a, Cho biểu thức $Q(x)$ xác định $\forall x \in R$ thỏa mãn $Q(x) + 2Q(\frac{1}{x}) = x^3$
+$\otimes$ Thay $x = 2$ vào $Q(x) + 2Q(\frac{1}{x}) = x^3$
+$Q(x) + 2Q(\frac{1}{x}) = x^3$",2905,195
+Bad34_part3.jpeg,"```markdown
+$Q(x_2) + 2Q\left(\frac{1}{2}\right) = 8 \quad (1)$  
+
+Thay $x = \frac{1}{2}$ vào $Q(x) + 2Q\left(\frac{1}{x}\right) = x^3 - hi$  
+
+$Q\left(\frac{1}{2}\right) + 2Q(2) = \frac{1}{8} \quad (2)$  
+
+Gọi 1 và 2 = )  
+$\begin{cases} 
+Q(x_2) + 2Q\left(\frac{1}{2}\right) = 8 \\ 
+2Q(x_2) + Q\left(\frac{1}{2}\right) = \frac{1}{8} 
+\end{cases} \Rightarrow \begin{cases} 
+Q(x_2) + 2Q\left(\frac{1}{2}\right) = 7 \\ 
+4Q(2) + 2Q\left(\frac{1}{2}\right) = \frac{1}{4} 
+\end{cases}$
+```","$$Q(2) + 2Q\left(\frac{1}{2}\right) = 8 \quad (1)$$
+Thay $x = \frac{1}{2}$ vào $Q(x) + 2Q\left(\frac{1}{x}\right) = x^3$ thì
+$$Q\left(\frac{1}{2}\right) + 2Q(2) = \frac{1}{8} \quad (2)$$
+Từ (1) và (2)
+$$\Rightarrow \begin{cases} Q(2) + 2Q\left(\frac{1}{2}\right) = 8 \\ 2Q(2) + Q\left(\frac{1}{2}\right) = \frac{1}{8} \end{cases}$$
+$$\Rightarrow \begin{cases} Q(2) + 2Q\left(\frac{1}{2}\right) = 8 \\ 4Q(2) + 2Q\left(\frac{1}{2}\right) = \frac{1}{4} \end{cases}$$
+AN TOÀN",3067,251
+Bad36_part1.jpg,"```markdown
+Câu 5  
+3x - (6 + 2x) < 3(x + 4)  
+x - 3x - 4 - 6 < 0  
+-2x < 10  
+x < -5  
+
+Câu 6  
+a) 2x + 1 > 0  
+x > -1/2  
+
+b) 0.5x - 6 < 0  
+x < 12  
+
+c) -2x + 3 ≤ 0  
+x ≥ 3/2  
+```","Dalo. No.
+Câu 5
+$3x - (6 + 2x) \le 3(x+4)$
+$x - 3x - 9 - 6 \le 0$
+$-2x \le 10$
+$x \le -5$
+
+Câu 6
+a) $2x + 1 \ge 0$
+$x > \frac{-1}{2}$
+b) $0.5x - 6 \le 0$
+$x \le 12$
+c) $-2x + 3 \le 0$
+$x \le \frac{3}{2}$",2983,117
+Bad36_part2.jpg,"Câu 7  
+$2x - 5 < 4x + 3$  
+
+$2x - 4x < 5 + 3$  
+
+$x < \dfrac{-1}{4}$  
+
+Câu 8  
+a) $8x - 5 > 0$  
+b) $-2x + 6 < 0$","Câu 7
+$2x-5 \le 4x+3$
+$2x-4x \le 5+3$
+$x \le \frac{-1}{4}$
+
+Câu 8
+a) $x-5 > 0$  b) $-2x+6 \le 0$",2283,77
+Bad36_part3.jpg,"```markdown
+Câu 9  
+a, $\frac{2}{9} x - 2 < \frac{1}{3}$  
+
+$\frac{2}{9} x < 6 \frac{1}{3} + \frac{6}{3}$  
+
+$x < \frac{56}{6}$  
+
+b, $3x - 4 > 8x + 2$  
+
+$-5x > 6$  
+
+$x > \frac{6}{-5}$
+```","$x > \frac{5}{8}$  $x \ll \frac{1}{3}$
+Câu 9
+a) $\frac{2}{9}x - 2 < \frac{1}{3}$  b) $3x - 4 > 8x + 2$
+$\frac{2}{9}x < \frac{1}{3} + \frac{6}{3}$  $-5x > 6$
+$x < \frac{56}{6}$  $x > \frac{-6}{5}$
+
+HẢI LONG
+26/08/2025 17:50",2983,105
+Bad37_part1.jpg,"```markdown
+c) 2x + 7 < 2x + 5  
+2x - 2x < -7 + 5  
+0 < -2 (vô lí)  
+=> vô nghiệm  
+
+Bảo theo đề bài ta lập được ptính  
+(60 + 67x) : 137 > 70  
+x 71 83 93  
+=> bạn dương phải được ít nhất 97 điểm.
+```","Date . . . No.
+C) $2x+7 < 2x+5$
+$2x-2x < -7+5$
+$0 < -2$ (vô lí)
+$\Rightarrow$ Vô nghiệm.
+Bài 10 theo đề bài ta lập được pt trình
+$(60+67+x)/3 > 70$
+$x > 7/03/93$
+$\Rightarrow$ Bạn Dũng phải được ít nhất 93 điểm.",3074,92
+Bad37_part2.jpg,"```markdown
+Câu 11.  
+theo đề bài ta lập được pt  
+(9,1,2 + 6,9,2 + x) : 3 > 8  
+x > 9  
+vậy điểm tiếng anh ít nhất phải bằng 9  
+
+Câu 12, 13  
+ta lập được phương trình:  
+15 + 12.x = 200 (nghìn đồng)  
+x = 15 (km)  
+=> với 200 nghìn ta có thể đi được 15 km.
+```","Câu 11:
+theo đề bài ta lập được pt
+$(9,1.2 + 6.9.2 + x) : 3 \ge 8$
+$x \ge 9$
+Vậy điểm tiếng anh ít nhất phải bằng 9
+
+Câu 12-13
+ta lập được phương trình:
+$15 + 12x = 200$ (nghìn đồng)
+$x = 15 (km)$
+$\Rightarrow$ với 200 nghìn ta có thể đi được 15km.",2905,112
+Bad37_part3.jpg,No content detected,26/08/2025 17:50,2941,0
+Bad38_bottom.jpeg,"```markdown
+- x2023  
+4  x⁴ - x⁴ - x³ + x³ + x⁷ x² - x . x - 2 x 2023  
+1 f(2023) = 0  x - 2023 = 2023 - 2023 = 0  
+
+Bài 2  
+N - 3x² - 4xy = 5x² + 7xy - 2y²  
+N = 5x² - 3x² + 7xy + 4xy - 2y²  
+N = 2x² + 11xy - 2y²  
+NĐ (x - 3) 2020 2020 + ; c2y + 6 ) 2022 2022 210  
+⇒ (3x - 3) 2020 + (2y + 6 ) 2022 210  
+```","$-x^{2023}$
+$4) x^4 - x^3 + x^2 - x - 2x^{2023}$
+$4) f(2023) = 0  x - 2023 = 2023 - 2023 = 0$
+Bài 2
+$N = 3x^2 - 4xy = 5x^2 + 7xy - 2y^2$
+$N = 5x^2 - 3x^2 + 7xy + 4xy - 2y^2$
+$N = 2x^2 + 11xy - 2y^2$
+$d) (x - 3)^{2020} + (2y + 6)^{2022} = 0$
+$\Rightarrow (x - 3)^{2020} + (2y + 6)^{2022} = 0$",2983,197
+Bad38_top.jpeg,"$$
+- f(200) = 200 - (x+1)x^7 + (x+1)x^6 - (x+1)x^5 + \ldots - 201(x+1)x^4 + x^7
+$$
+
+$$
+= x^8 - x^8 - x^7 + x^7 + x^6 - x^6 + \ldots - x^2 - x + x + 1
+$$
+
+$$
+f(200) = 1
+$$
+
+$$
+f(2023) = x^4 - 9(x+1)x^3 + 7(2x-1)x^2 + 10x + \ldots
+$$","```markdown
+$J(x) = x^8$
+$- f(200) = 200 - (x+1)x^7 + (x+1)x^6 + (x+1)x^5$
+$+... - 201(x+1)x + (x+1)$
+$= x^8 - x^8 - x^7 + x^7 + x^6 - x^6 - ... - x^2 - x$
+$+ x + 1$
+$f(200) = 1$
+
+b)
+$f(2023) = x^4 - (x+1)x^3 + (x+1)x^2$
+```",3054,151
+Bad39_part1.jpeg,"```markdown
+Bài 1  
+a, $f(g(x)) = g(f(x)) \Rightarrow x - 200$  
+$= \frac{x^9}{x^8} = x(x-1)$  
+$f(200) = x^8 - (x+1)x^7 + (x+1)x^6 - (x+1)x^5 + \ldots + (x+1)x + 1$  
+$f(200) = x^8 - [x^9 + x^7] + [x^7 + x^6] - [x^6 + x^5] + \ldots + (x^2 + x) + 20$  
+$f(200) = x^8 - x^9 = x^7 + x^7 - x^6 + x^6 - x^5 + \ldots - x^2 + - x + 201$  
+$f(200) = -x + 201$  
+$f(200) = -200 + 201$  
+$f(200) = 1$  
+b, Với $x = 2023 \Rightarrow x + 1 = 2023$
+```","Date...........No...........
+Bài 1
+a, $f(x) = f(200) \Rightarrow x = 200$
+$f(x) = x+1$
+$f(200) = x^8 - (x+1)x^7 + (x+1)x^6 - (x+1)x^5 + ... + (x+1)x + 1$
+$f(200) = x^8 - (x^8+x^7) + (x^7+x^6) - (x^6+x^5) + ... + (x^2+x) + 201$
+$f(200) = x^8 - x^8 - x^7 + x^7 + x^6 - x^6 - x^5 + ... - x^2 - x + 201$
+$f(200) = -x + 201$
+$f(200) = -200 + 201$
+$f(200) = 1$
+b, Vì $x = 2023 \Rightarrow x+1 = 2023$",3074,253
+Bad39_part2.jpeg,"$$
+x - 1 = 2023
+$$
+
+$$
+f(x) = x^4 - (x + 1)x^3 + (x - 1)x^2 + (x + \sqrt{x} - x)
+$$
+
+$$
+f(x) = x^4 - (x^4 + x^3) + (x^3 - x^2) + (x^2 + x) - x
+$$
+
+$$
+f(x) = x^4 - x^4 - x^3 + x^3 - x^2 + x^2 - x - x
+$$
+
+$$
+f(x) = - x - x
+$$
+
+$$
+f(x) = - 2023 - 2023
+$$
+
+$$
+f(x) = - 4046
+$$
+
+Bài 3
+
+$$
+Q(1) = a.1^2 + b.1 + c
+$$","$$x-1=2023$$
+$$f(x)=x^4-(x+1)x^3+(x-1)x^2+(x+1)x-x$$
+$$f(x)=x^4-(x^4+x^3)+(x^3-x^2)+(x^2+x)-x$$
+$$f(x)=x^4-x^4-x^3+x^3-x^2+x^2+x-x$$
+$$f(x)=-x-x$$
+$$f(x)=-2023-2023$$
+$$f(x)=-4046$$
+Bài 3
+$$Q(1)=a.1^2+b.1+c$$",3074,199
+Bad39_part3.jpeg,"$$
+= a + b + c
+$$
+
+$$
+Q(-2) = a.(-2)^2 + b.(-2) + c
+$$
+
+$$
+= 4a - 2b + c
+$$
+
+$$
+3a + b + 2c = 0
+$$
+
+$$
+\Rightarrow b = -3a - 2c
+$$
+
+thay
+
+$$
+Q(1) = a - 3 - 2c + c
+$$
+
+$$
+= -2a - c
+$$
+
+$$
+= -(2a + c)
+$$
+
+$$
+Q(-2) = 4a - 2(-3a - 2c) + c
+$$
+
+$$
+= 4a + 6a + 4c + c
+$$","$=-4a+b+c$
+$Q(-2)=a.(-2)^2+b.(-2)+c$
+$=4a-2b+c$
+$3a+b+2c=0$
+$\Rightarrow b=-3a-2c$
+Thay
+$Q(1)=a-3-2c+c$
+$=-2a-c$
+$Q(-2)=4a-2(-3a-2c)+c$
+$=4a+6a+4c+c$ AN TOÀN",3067,172
+Bad3_part1.jpeg,"```markdown
+Q(1). Q(-2) = -Q(a + c). (10a + 5c)  
+          = -(2a + c). 5(2a + c)  
+          = -5(2a + c)^2 < 0  
+do (2a + c)^2 ≥ 0 (đpcm
+```","Date.........No.........
+Q (1). Q (-2) = $-(2a+c).(10u+5c)$
+$= -(2a+c).5(2a+c)$
+$= -5(2a+c)^2 \le 0$
+do $(2a+c)^2 \ge 0$",2983,75
+Bad3_part2.jpeg,"```markdown
+
+```","```markdown
+```",3029,4
+Bad3_part3.jpeg,"```markdown
+AN TOÀN
+```","AN TOÀN
+Scanned with
+CS CamScanner",3054,9
+Bad4_bottom.jpeg,"```markdown
+Bài 1  
+Cho biểu thức $f(x) = x^8 - 201x^7 + 201x^6 - 201x^5 + 201x + 201$. Tính $f(200)$  
+
+Giải
+```","Vậy nếu $a+b=1$ thì $g(a)+g(b)=1$
+Bài 1
+a, Cho biểu thức $f(x)=x^8-201x^7+201x^6-201x^5+$
+$201x+201$. Tính $f(200)$
+Giải",3113,57
+Bad4_top.jpeg,"```markdown
+$g(a) + g(b) = \frac{5^b}{5 + 25^b} + \frac{25^b}{25^b + b} = \frac{5 + 25^b}{25^b + b} = 1$
+```","Date..................No...........
+$$ g(a)+g(b) = \frac{5}{5+25^b} + \frac{25^b}{25^b+5} = \frac{5+25^b}{25^b+5} = 1 $$",2905,62
+Bad5_part1.jpeg,"```markdown
+3fQ(3Q(2)) - 1/6 - 1/4 = 8  
+
+3Q(2) = -31/4  
+
+Q(2) = -31/4 × 1/3  
+
+Q(2) = -31/12  
+
+Vậy Q(2) = -31/12  
+```","Date...........No...........
+$$
+3Q(2) - \frac{1}{4} = 8
+$$
+$$
+3Q(2) = \frac{-31}{4}
+$$
+$$
+Q(2) = \frac{-31}{4} \times \frac{1}{3}
+$$
+$$
+Q(2) = \frac{-31}{12}
+$$
+Vậy $Q(2) = \frac{-31}{12}$",2983,75
+Bad5_part2.jpeg,"```markdown
+Bài 1  
+b, Cho biểu thức $Q(x)$ xác định $\forall x \in \mathbb{R}$ thỏa mãn  
+$xQ(x-3) = (x^2 - 16)Q(x)$. Tính $Q(-2)$  
+
+Thay $x = -2$ vào $xQ(x-3) = (x^2 - 16)Q(x)$  
+$-2Q(-2-3) = (-2^2 - 16)Q(-2)$  
+$-2Q(-5) = (4 - 16)Q(-2)$  
+$-2Q(-5) = -12Q(-2)$  
+$Q(x-3) = 6Q(-2)$  
+```","Bài 4
+b, Cho biểu thức $Q(x)$ xác định $\forall x \in R$ thỏa mãn $xQ(x-3)=(x^2-16)Q(x)$. Tính $Q(-2)$
+Thay $x=-2$ vào $xQ(x-3)=(x^2-16)Q(x)$
+$-2Q(-2-3)=(-2^2-16)Q(-2)$
+$-2Q(-5)=(4-16)Q(-2)$
+$-2Q(-5)=-12Q(-2)$
+$Q(x-3)=$",3113,163
+Bad5_part3.jpeg,"```markdown
+x - 3 = -2  
+x = -2 + 3  
+x = 1  
+
+① Chạy xe Q(x - 3) = x = 1  ta có với x:  
+x Q (x - 3) = (x² - 16) Q(1) thì  
+1 Q (1 - 3) = -15 (1² - 16) Q(1)  
+1 Q (-2) = -15 Q(1) (*)  
+Q (x - 3) = Q(1)  
+x - 3 = 1  
+x = 1 + 3  
+x = 4  
+```","$$x-3=-2$$
+$$x=-2+3$$
+$$x=1$$
+$$\text{Thay } x=1 \text{ ta có:}$$
+$$xQ(x-3)=(x^2-16)Q(1)$$
+$$1Q(1-3)=-15Q(1)$$
+$$Q(-2)=-15Q(1) \quad (*)$$
+$$Q(x-3)=Q(1)$$
+$$x-3=1$$
+$$x=1+3$$
+$$x=4$$
+AN TOÀN",2973,140
+Bad7_bottom.jpg,"```markdown
+bài 6  
+25 200000 m³  
+
+Bài 7  
+a) A = 2021 + 2022 + ... + 2028 + 2029  
+2 4 = 2021¹ + 2022¹ + ... + 2029¹  
+
+Bổ sung  
+Bài 4  
+a) 10 9  
+b) 9,5  
+c) 10  
+
+Thiếu: 2 bài 5 ; bài 7  
+```","bài 6
+25 200000 $m^3$
+Bài 7
+$A = 2021 + 2022 + ... + 2028 + 2029$
+$A = 2021^1 + 2022^1 + ... + 2029^1$
+Bổ sung
+Bài 4
+a) 109
+b) 9,5
+c) 10
+Thiếu: 2 bài 5; bài 7",3095,105
+Bad7_top.jpg,"```markdown
+d) 1345 - x + 264 = 3  
+2228 - 905 - 228 + 1905  
+= (200228 - 228) + (1405 - 905)  
+= 2000 + 1000  
+= 3000  
+
+Bài 9  
+Số bé năm 2021: 39392 - 5307 = 34085 bé  
+Số bé năm 2022: 34085 - 726 = 33359 bé  
+Tổng số bé cả 3 năm: 39392 + 34085 + 33359 = 106836 bé  
+```","Thứ ngày  
+. 1984 / 9  
+. 1942  
+. 5451; 5236  
+Thứ ngày  
+$$  
+\text{d)} 1315 - x + 264 = 3  
+$$  
+$$  
+2228 - 905 - 228 + 1905  
+$$  
+$$  
+= (20228 - 228) + (1905 - 905)  
+$$  
+$$  
+= 2000 + 1000  
+$$  
+$$  
+= 3000  
+$$  
+Bài 4  
+Số bé năm 2021: $39392 - 5307 = 34085$ bé  
+Số bé năm 2022: $34085 - 726 = 33359$ bé  
+Tổng số bé cả 3 năm: $39392 + 34085 + 33359 = $  
+$106836$ bé",2905,134
+Bad8_part1.jpeg,"```markdown
+Giả sử  $P(x) = ax^4 + bx^3 + cx^2 + dx + e$.  
+
+Dưới điều kiện  $p(1-x) = p(x)$  ta có thay vào  
+.  $p(1-x) = a(1-x)^4 + b(1-x)^3 + c(1-x)^2 + d(1-x) + e$  
+
+.  $(1-x)^2 = 1 - 2x + x^2$  
+
+.  $(1-x)^3 = 1 - 3x + 3x^2 - 2x^3$  
+
+.  $(1-x)^4 = 1 - 4x + 6x^2 - 4x^3 + 2x^4$  
+```","Dato . . . No.
+Giả sử $P(x) = ax^4 + bx^3 + Cx^2 + dx + e$
+Dựa điều kiện $P(1-x) = P(x)$ ta thay vào
+$P(1-x) = a(1-x)^4 + b(1-x)^3 + C(1-x)^2 + d(1-x) + e$
+Ta có
+$(1-x)^2 = 1-2x+x^2$
+$(1-x)^3 = 1-3x+3x^2-x^3$
+$(1-x)^4 = 1-4x+6x^2-4x^3+x^4$",3113,173
+Bad8_part2.jpeg,"Rồi thay lại  
+$P(1-x) = a(x^4 - 4x^3 + 6x^2 - 4x + 1)$  
+$+ b(x^2 - 2x + 1) + c(1 - x) + e$  
+
+Lấy theo thứ bậc (theo số) của $x^4, x^3, x^2, x, 1$  
+Rồi so sánh với  
+$p(x) = a x^4 + b x^3 + c x^2 + d x + e$  
+
+$\Rightarrow$ (ở số hạng số tương đương)  
+Hệ số $x^3$ chỉ có ở nên thay đổi  
+Hệ số số $x^3$ từ $-4a - b$ đổi sang nên  
+$b = -4a - b \Rightarrow 2b = -4a \Rightarrow b = -2a$  
+
+Vì $b = -2a$ mà $a \geq 0$ nên chỉ có thể  
+$\Rightarrow a \geq 0 \Rightarrow b \leq 0$  
+
+Tiếp tục,","Rồi thay lại
+$P(1-x) = ax^4 - 4ax^3 + 6ax^2 - 4ax + a$
+$+ (b(1-x)^3 + c(1-x)^2 + d(1-x) + e)$
+$+ (b(-x^3 + 3x^2 - 3x + 1))$
+$+ (c(x^2 - 2x + 1))$
+$+ d(1-x) + e$
+Gõ theo bậc (hệ số của $x^4, x^3, x^2, x, 1$)
+hay so sánh với
+$P(x) = ax^4 + bx^3 + cx^2 + dx + e$
+$\Rightarrow$ So sánh hệ số
+Hệ số $x^3$: Chỉ có $a$ nên không đúng
+Hệ số $x^3$: $-4a - b$ đối xứng nên
+$b = -4a - b \Rightarrow 2b = -4a \Rightarrow b = -2a$
+$b^2 = -2a$
+Vì $b \in N$ mà $a \ge 0$ nên chỉ có thể
+$\Rightarrow a = 0 \Rightarrow b = 0$
+Tiếp tục",2957,251
+Bad8_part3.jpeg,"$$
+\Rightarrow e - 6a + 3b + e c \Rightarrow 6a + 3b = 0
+$$
+
+thay $a = b = 0 \notag$
+
+- Hệ có nghiệm: $x : -4a - 3b - 2c \neq 0 \Rightarrow a = 0 \Rightarrow y - 2d = -4c$
+  
+  $-3b - 2c$
+
+thay $a = b = 0 \Rightarrow -2d = -2c \Rightarrow d = c$
+
+... Hệ có số a, b, d, e = c $\Rightarrow a, d, b, c, d = 0$","$$
+\text{He} = \text{a} + \text{b} + \text{c}
+$$
+Số với chính nó:
+$$
+e = 6a + 3b + e \Rightarrow 6a + 3b = 0
+$$
+Thay $a = b = 0$
+Hệ số $x: -4c - 3b - 2c \ne 0 \Rightarrow d = -2d
+$$
+$$
+-3b - 2c
+$$
+Thay $a = b = 0 \Rightarrow d = -2c \Rightarrow d = e
+$$
+Hệ số $a + b + d + e = y a + b + c + d = 0
+$$",3067,157
+Bad9_bottom.jpg,"```markdown
+b) 1027 + 3005 - 27  
+= (1027 - 27) + 3005  
+= 1000 + 3005  
+= 4005  
+
+c) 571 + 216 + 129 + 124  
+= (571 + 129) + (216 + 124)  
+= 700 + 340  
+= 1040  
+```","b) $1027 + 3005 - 27$
+$= 1027 - 27 + 3005$
+$= 1000 + 3005$
+$= 4005$
+c) $571 + 216 + 129 + 124$
+$= (571 + 129) + (216 + 124)$
+$= 700 + 340$
+$= 1040$",3054,85
+Bad9_top.jpg,"```markdown
+c) 454 + 643  
+
+d) 3000  
+
+Bài 1  
+
+a) 77558  
+
+b) 83154  
+
+c) 740154  
+
+d) 2117882  
+
+Bài 2  
+
+a) 117 + 68 + 23 + 32  
+= (117 + 23) + (68 + 32)  
+= 140 + 100  
+= 240  
+```","c) $451 + 1643$
+d) $3000$
+Bài 1
+a) $7558$
+b) $83154$
+c) $740154$
+d) $2117882$
+Bài 2
+a) $117 + 68 + 23 + 32$
+$= (117 + 23) + (68 + 32)$
+$= 140 + 100$",2905,93
+Normal10_part1.jpg,"```markdown
+$\Rightarrow AD + AM + BM = > AD - AM - BM.$  
+
+$\Rightarrow AD - \quad \Rightarrow 2AD - AB$  
+
+b) 2 Tác ABCD là hbh  
+
+$\Rightarrow \hat{A} = \hat{C}$  
+
+1) b) Vì E là td' CD  
+
+Nên $DE = \frac{CD}{2}$  
+
+Mà CD = AB (vì ABCD là hbh)
+```","Date  No
+$AD(AM+BM) = AD-AMBM$
+$AD = 2AD = AB$
+$A = C$
+1) b) Vì E là tđ CD
+Nên $OE = \frac{CD}{2}$
+Mà $CD = AB$ (vì ABCD là hbh)",2973,103
+Normal10_part2.jpg,"Mà 2AD = AB (cmt)  
+
+=> DE = AD  
+
+Xét $\triangle ADE$ ta có:  
++ $\widehat{ADP} = \widehat{PDE}$  
++ $\widehat{ADE} = \widehat{ADC} = 30^\circ$  
+
+=> $\widehat{DAE} = 180^\circ - 30^\circ = 150^\circ$  
+
+Ta có $\widehat{ADE} = 30^\circ$ vì AD = DE  
+
+Vì AD = DE","$$ \Rightarrow DE = \frac{AB}{2} $$
+Mà $2AD = AB$ (cmt)
+$ \Rightarrow DE = AD $
+Xét $\triangle ADE$ ta có:
+$ +) AD = DE $
+$ +) \widehat{ADE} = \widehat{ADC} = 30^\circ $
+$ \Rightarrow \widehat{DAE} = 180^\circ - 30^\circ = 150^\circ $
+Ta có $\widehat{ADE} = 30^\circ$ vì $AD = DE$
+Vì $AD = DE$",3014,114
+Normal10_part3.jpg,"```markdown
+=> ∆ADE cân tại D  
+=> ∠DAE = ∠DEA = (180° - 30°) : 2 = 75°  
+Nên ∆ADE ko đều  
+
+2) Vì ta có E là tđ ep  
+=> EC = CD/2 = AB/2  
+
+Xét ∆AEC, ta có:  
+AE = EC  
+=> ∆AEC cân tại E  
+```","```markdown
+$\Rightarrow \triangle ADE$ cân tại $D$
+$\Rightarrow \widehat{DAE} = \widehat{DEA} = (180^\circ - 30^\circ) : 2 = 75^\circ$
+Nên $\triangle ADE$ ko đều
+2) Vì ta có $E$ là tđ $CP$
+$\Rightarrow EC = \frac{CD}{2} \frac{AB}{2}$
+
+Xét $\triangle AEC$, ta có:
+$AE = EC$
+$\Rightarrow \triangle AEC$ cân tại $E$
+```",2973,90
+Normal11_part1.jpeg,"```markdown
+Bài 4:  
+a) Thay $x = 2$ vào $f(x) + 3f\left(\frac{1}{x}\right) = x^2$  
+thì  
+$f(2) + 3f\left(\frac{1}{2}\right) = 4$  
+
+Thay $x = \frac{1}{2}$ thì $f\left(\frac{1}{2}\right) + 3f(*) = \frac{1}{4}$
+```","Bài 4:
+a) Thay $x=2$ vào $Q(x)+3Q(\frac{1}{x})=x^2$
+thì
+$Q(2)+3Q(\frac{1}{2})=4$
+Thay $x=1$ thì $Q(1)+3Q(1)=1$",3113,113
+Normal11_part2.jpeg,"$$
+\text{Ta có } \quad 2Q(2) + 2Q(1) = 4
+$$
+
+$$
+2Q(2) + 2 \left(\frac{1}{2}\right) = \frac{1}{4}
+$$
+
+$$
+Q(2) + 2Q\left(\frac{1}{2}\right) = 4 \quad (1)
+$$
+
+$$
+4Q(2) + 2Q\left(\frac{1}{2}\right) = \frac{1}{2} \quad (2)
+$$
+
+Lấy (1) - (2) : $Q(2) - 4Q(2) = 4 - \frac{1}{2}$
+
+$$
+-3Q(2) = -\frac{7}{2}
+$$
+
+$$
+Q(2) = -\frac{7}{6}
+$$","$$2$$
+$$Caco' \begin{cases} 2Q(2) + 2Q(1) = 4 \\ 2Q(2) + Q(\frac{1}{2}) = \frac{1}{4} \end{cases}$$
+$$\Rightarrow 2Q(2) + 2Q(1) = 4 (1)$$
+$$4Q(2) + 2Q(\frac{1}{2}) = \frac{1}{2} (2)$$
+$$Lấy (1) - (2) : Q(2) - 4Q(2) = 4 - \frac{1}{2}$$
+$$-3Q(2) = \frac{7}{2}$$
+$$Q(2) = -\frac{7}{6}$$",2957,197
+Normal11_part3.jpeg,"```markdown
+b) thay $x = -2$ vào ta có  
+$\mathrm{Q}(-2) = $  
+
+thay $x = 1$ vào thì $\mathrm{Q}(x^2 - 3) = \mathrm{Q}(-2); \mathrm{Q}(x) = \mathrm{Q}(1)$  
+
+Vậy $1 \cdot \mathrm{P}(-2) = -15 \cdot \mathrm{P}(1)$  
+$\Rightarrow \mathrm{P}(-2) = -15$
+```","$$ \Rightarrow Q(2) = \frac{-7}{6} $$
+b) Thay $x = -2$ vào ta có:
+$$ Q(-5) = (4-16) \cdot Q(-2) $$
+$$ \Rightarrow -2Q(-5) = 12Q(-2) $$
+$$ Q(-5) = -6Q(-2) (1) $$
+Thay $x = 1$ vào thì $Q(x-3) = Q(-2) \cdot Q(x) = Q(1) $
+$$ 1^2 - 16 = -15 $$
+Vậy $1. P(-2) = -15. (P1) $
+$$ = -15 $$
+$$ \Rightarrow P(-2) = -15 $$
+Date",3067,119
+Normal12_part1.jpg,"```markdown
+Bài 7:
+
+Vì $ABCD$ là hbh nên  
+$\Rightarrow A + D = 180^\circ$  
+$120^\circ + D = 180^\circ$
+```","Bài 7.
+A M B
+D E C
+Vì ABCD là hbh nên
+$\Rightarrow A+D=180^o$
+$120^o+D=180^o$",2957,45
+Normal12_part2.jpg,"```markdown
+D = 180° - 120°  
+D = 60°  
+Ta có: DM là tia phân giác của góc D  
+=> ∠ADM = ∠CDM  
+Ta có:  
+∠ADM + ∠CDM = ∠ADE  
+∠ADM + ∠CDM = 60°  
+=> ∠ADM = ∠CDM = 60° : 2  
+= 30  
+
+Xét ∆ADM, ta có:  
+∠DAM + ∠AMD + ∠MDA = 180°
+```","$D = 180^o - 120^o$
+$D = 60^o$
+Ta có: $DM$ là tia p.giác của góc $D$
+$\Rightarrow \widehat{ADM} = \widehat{CDM}$
+Ta có:
+$\widehat{ADM} + \widehat{CDM} = \widehat{ADE}$
+$\widehat{ADM} + \widehat{CDM} = 60^o$
+$\Rightarrow \widehat{ADM} = \widehat{CDM} = 60^o : 2$
+$= 30^o$
+Xét $\triangle ADM$, ta có:
+$\widehat{A} + \widehat{AMD} + \widehat{MDA} = 180^o$",3030,120
+Normal12_part3.jpg,"$$
+120^\circ + \widehat{AMD} + 30^\circ = 180^\circ
+$$
+
+$$
+\widehat{AMD} = 180^\circ - 120^\circ - 30^\circ
+$$
+
+$$
+\widehat{AMD} = 30^\circ
+$$
+
+Vì $\widehat{D} = \widehat{M} = 30^\circ$  
+
+$\Rightarrow \triangle ADM$ là tam giác cân tại $A$  
+
+Ta có: $M$ là trung điểm $AB$  
+
+$\Rightarrow AM = BM \quad (1)$  
+
+Ta lại có: $\triangle ADM$ là tam giác cân tại $A$  
+
+$\Rightarrow DA = MA \quad (2)$  
+
+Từ (1) và (2)","$120^\circ + \widehat{AMD} + 30^\circ = 180^\circ$  
+$\widehat{AMD} = 180^\circ - 120^\circ - 30^\circ$  
+$\widehat{AMD} = 30^\circ$  
+Vì $\widehat{D} = \widehat{M} = 30^\circ$  
+$\Rightarrow \triangle ADM$ là tam giác cân tại $A$  
+Ta có: $M$ là $tđ$ $AB$  
+$\Rightarrow AM = BM$ (1)  
+Ta lại có: $\triangle ADM$ là tam giác cân tại $A$  
+$\Rightarrow DA = MA$ (2)  
+Từ (1) và (2)",3054,168
+Normal13_part1.jpg,"mà AM = $\frac{1}{2}$ AB  
+
+a) AB = 2AD (đ/cm)  
+
+b) Ta có: $\widehat{A} = 120^\circ$  
+$\Rightarrow \widehat{D} = 60^\circ$ (1)  
+
+mà E là trung điểm DC  
+$\Rightarrow DE = \frac{1}{2} DC$","$M\hat{A} AM = \frac{1}{2} AB$
+
+$b)$ $AB = 2AD (đlcm)$
+Ta có: $\hat{A} = 120^\circ$
+$\Rightarrow \hat{D} = 60^\circ$ (1)
+mà E là trung điểm DC
+$\Rightarrow DE = \frac{1}{2} DC$",3025,85
+Normal13_part2.jpg,"mà $AB = DC$ (t/c)  
+
+$DE = \frac{1}{2} AB = AD \quad (2)$  
+
+$\Rightarrow \triangle AD$ từ (1) và (2) = $\triangle ADE$ đều (đlcm)  
+
+vì $\triangle ADE$ đều (cm*)","$$2$$
+mà $AB:DC(+C)$
+$=) DF = \frac{1}{2} AB = AD$ (2)
+
+$=) \Delta AD$ Từ (1) và (2) $=) \Delta ADE$ đều (đpcm)
+Vì $\Delta ADE$ đều (cmt)",3113,68
+Normal13_part3.jpg,"```markdown
+=> 1  AD - DE = AE  
+mà AE // DC (CE là td)  
+=> 1 Δ AIC cắt tại E (điểm cm)  
+```","$> AD=DE=AE$
+mà $AE \cap FC = \{I\}$ (bài tập)
+$\Rightarrow \triangle AIC$ cân tại $E$ (đpcm)",2986,42
+Normal14_part1.jpg,"```markdown
+Hình bình hành  
+
+Định nghĩa  
+- Tứ giác các cặp cạnh đối song song  
+- Tính chất  
++ Cạnh đối bằng nhau  
++ Các góc đối bằng nhau  
++ Hai đường chéo nhau tại tđ  
+- Dấu hiệu  
+```","Hình bình hành
+Định nghĩa
+- Tứ giác có các cạnh đối song song
+- Tính chất
++ Cạnh đối bằng nhau
++ Các góc đối bằng nhau
++ Hai đường chéo cắt nhau tại trung điểm mỗi đường
+- Dấu hiệu",3014,60
+Normal14_part2.jpg,"```markdown
+1. Cặp cạnh liền = nhau  
+
+1. Các cạnh đối bằng nhau  
+BTVN: 7  
+```","+ Cận cạnh $11$ và nhau
++ Các cạnh đối bằng nhau
+BTVN: $7$",3009,29
+Normal14_part3.jpg,"Vì $\square ABCD$ là hbh  
+
+$\Rightarrow$ Nên $AB \parallel CD$ (c.t.c)  
+$ \Rightarrow \widehat{m1} = \widehat{D1}$ (CSLT)  
+
+mà $\widehat{D1} = \widehat{D2}$ (DMPLg)  
+$\Rightarrow \widehat{D2} = \widehat{m1}$  
+$\Rightarrow \triangle APM$ cân tại $A$  
+$\Rightarrow AM = AD$","Vì $\square ABCD$ là hbh
+$\Rightarrow$ Nên $AB // CD$ (t/c)
+$\Rightarrow \hat{M_1} = \hat{D_1}$ (SLT)
+mà $\hat{D_1} = \hat{D_2}$ (DM p/g)
+$\Rightarrow \hat{D_2} = \hat{M_1}$
+$\Rightarrow \triangle ADM$ cân tại $A$
+$\Rightarrow AM = AD$",3067,116
+Normal15_part1.jpg,"```markdown
+b t v n  
+a) 89 + 79 + 79.2 =  
+89 + 79,36 =  
+168 + 36 =  
+209
+```","Luyện nét chữ
+btvn
+a) $89 + 79 + 79 : 2 =$
+$89 + 79 + 36 =$
+$168 + 36 =$
+$204$",3074,39
+Normal15_part2.jpg,"```markdown
+a) $\left[192 - (45 : 15)^4 \right] : 3 = $  
+$(192 - 3^4) : 3 = $  
+$(192 - 81) : 3 = $  
+$111 : 3 = 37$  
+
+b) $100 - \left[180 : (65 + 35) \right] : 2 = $  
+$100 - (180 - 100) : 2 = $  
+$100 - 80 : 2 = $  
+$100 - 40 = 60$  
+```","b) $ [192 - (45 \cdot 15)^4] : 3 = $
+$ (192 - 3^4) : 3 = $
+$ (192 - 81) : 3 = $
+$ 111 : 3 = 37 $
+
+c) $ 100 - [180 - (65 + 35)] : 2 = $
+$ 100 - (180 - 100) : 2 = $
+$ 100 - 80 : 2 = $
+$ 100 - 40 = 60 $
+
+d) $ 86 - [15 \cdot (64 - 39) : 75 + 11] = $",3103,124
+Normal15_part3.jpg,"```markdown
+86 - [ 75 , 25 ]  175 + 11
+
+86 - [ 375 : 75 + 11
+
+86 - [ 5 + 41 ] =
+
+86 - 16 = 70
+```","$$
+86 - [15 : 25] : 275 + 11] =
+$$
+$$
+86 - [375 : 75 + 11] =
+$$
+$$
+86 - [5 + 11] =
+$$
+$$
+86 - 16 = 70
+$$
+Giấy tiêu chuẩn chống thấm, chống lóa  $\star \star \star \star \star \star \star$  AN TOÀN",3009,51
+Normal16_part1.jpg,"```markdown
+Bài 9  
+a) 451 + ( - 28 - 2c ) = 537  
+- 28 - 2c = 537 - 451  
+128 - 2c = 86  
+128 - 2c = 128 - 86  
+c = 42  
+```","Bài 9
+a) $451 + (128 - x) = 537$
+$128 - x = 537 - 451$
+$128 - x = 86$
+$x = 128 - 86$
+$x = 42$",3074,67
+Normal16_part2.jpg,"```markdown
+$6 \cdot 3^{x-2} + 5 \cdot 2^3 = 47 + 18 \cdot (4^2 - 7)$  
+
+$3^{x-2} + 5 \cdot 8 = 47 + 18 \cdot (16 - 7)$  
+
+$3^{x-2} + 40 = 47 + 18 \cdot 9$  
+
+$3^{x-2} + 40 = 47 + 2$  
+
+$3^{x-2} + 40 = 49$  
+
+$3^{x-2} = 49 - 40$  
+
+$3^{x-2} = 9 = 3^2$
+```","$$693^{x-2}+5 \cdot 2^3 - 47 + 18 (4^2 - 7)$$
+$$3^{x-2} + 5 \cdot 8 = 47 + 18 \cdot (16 - 7)$$
+$$3^{x-2} + 40 = 47 + 18 \cdot 9$$
+$$3^{x-2} + 40 = 47 + 162$$
+$$3^{x-2} + 40 = 209$$
+$$3^{x-2} = 209 - 40$$
+$$3^{x-2} = 169$$
+$$3^{x-2} = 13^2$$
+$$3^{x-2} = 9 \cdot 3^2$$",3048,162
+Normal16_part3.jpg,"Giấy tiêu chuẩn chống thấm, chống lóa  
+
+AN TOÀN","Giấy tiêu chuẩn chống thấm, chống lóa  $\star \star \star \star \star \star \star \star$  AN TOÀN",3074,16
+Normal17_part1.jpeg,"```markdown
+Bài 1:  
+a)  
+$\dfrac{x+3}{x-3} + \dfrac{x-2}{x} = 2$  
+
+$\dfrac{x(x+3)}{x(x-3)} + \dfrac{(x-3)(x-2)}{x(x-3)} = \dfrac{2x(x+3)}{x(x-3)}$
+```","Bài:
+a) $\frac{x+3}{x-3} + \frac{x-2}{x} = 2.$
+$\frac{x(x+3)}{x(x-3)} + \frac{(x-3)(x-2)}{x(x-3)} = \frac{2x(x-3)}{x(x-3)}$",2802,91
+Normal17_part2.jpeg,"```markdown
+$x(x+3)+(x-3)(x+2)=2x(x-3)$  
+$x^2+3x+x^2-2x-3x+6=2x^2-6x$  
+$2x^2 - 2x + 6 = 2x^2 - 6x$  
+$-2x + 6 = -6x$  
+$4x = 6$  
+$x = \dfrac{6}{4} = \dfrac{3}{2}$
+```","$x(x+3)+(x-3)(x-2)=2x(x-3)$
+$x^2+3x+x^2-2x-3x+6=2x^2-6x$
+$2x^2-2x+6=2x^2-6x$
+$-2x+6=-6x$
+$4x=-6$
+$x=-\frac{6}{4}=-\frac{3}{2}$",2973,116
+Normal17_part3.jpeg,"```markdown
+Vậy nghiệm của phương trình là $-\dfrac{3}{2}$  
+
+b) $\dfrac{x^c + 2}{x - 2} - \dfrac{9c - 2}{2 + x} = \dfrac{x^2 - 16}{x^2 - 4}$
+```","$$
+\frac{4}{2}
+$$
+Vậy nghiệm của phương trình là $ - \frac{3}{2} $
+b) $ \frac{x+2}{x-2} - \frac{x-2}{2+x} = \frac{x^2-16}{x^2-4} $",3074,72
+Normal18_bottom.jpeg,"```markdown
+$-x^2 - x + x f = 1$  
+$= 1$  
+
+Vậy $f(2000) = 1$.
+```","$-x^2-x+x+1$
+$=1$
+Vậy $f(200)=1.$",2802,38
+Normal18_top.jpeg,"```markdown
+1.  
+x = 200 thì x + 1 = 201  
+thay 201 vào bt:  
+f(200) = x^8 - (x + 1) . x^7 + (x + 1) . x^6 - (x + 1) 2^5  
++ ... - (x + 1) . x + (x + 1)^2  
+= x^8 - x^8 - x^7 + x^7 + x^6 - x^6 - 0^5 + ...
+```","1.
+$x = 200$ thì $x+1 = 201$
+Thay $201$ vào $x+1$ vào bt:
+$f(200) = x^8 - (x+1).x^7 + (x+1).x^6 - (x+1).x^5$
+$+... - (x+1).x + (x+1)$
+$= x^8 - x^8 - x^7 + x^7 + x^6 - x^6 - x^5 +$",3035,121
+Normal1_bottom.jpeg,"$$
+\Rightarrow f(2000) = 1
+$$
+
+$$
+\Rightarrow f(3000) = 1
+$$","$$ x^2 - x + 1 $$
+$$ \Rightarrow f(200) = -1 $$
+$$ \Rightarrow f(200) = -1 $$",3014,31
+Normal1_top.jpeg,"```markdown
+Bài 1  
+a) $F(x) = x^8 - 201x^7 + 201x^6 - 201x^5 + 201x + 201$  
+
+$F(200)$  Ta có  
+$x = 200$ thì ta có $x + 1 = 201$  
+Thay 201 - 200 + 1 vào biểu thức  
+$\Rightarrow F(200) = x^8 - (x + 1)x^7 + (x + 1)x^6 - (x + 1)x^5 + \ldots$  
+$= x^8 - x^8 - x^7 + x^7 + x^6 - x^6 - x^7 + \ldots$
+```","Bài
+a) $F(x) = x^8 - 201x^7 + 201x^6 - 201x^5 + ... + 201x^2 - 201x + 201$
+Tính $F(200)$
+Ta có $x = 200$ thì $x+1 = 201$
+Thay $201 = x+1$ vào biểu thức $F(x)$ ta được:
+$F(x) = x^8 - (x+1)x^7 + (x+1)x^6 - (x+1)x^5 + ... + (x+1)x^2 - (x+1)x + (x+1)$
+$F(x) = x^8 - x^8 - x^7 + x^7 + x^6 - x^6 - x^5 + ... + x^3 + x^2 - x^2 - x + x + 1$
+$F(x) = 1$
+Vậy $F(200) = 1$",2802,165
+Normal20_part1.jpeg,"```markdown
+$F_1 = 2 - \sqrt{3} + \sqrt{3}$  
+$F_2 = 2$  
+
+Bài 4  
+
+Thời gian với cháy một mình là đầy bể là $x$ (giờ)  
+$0 < x \geq 12$ (giờ)  
+
+$0 < y \geq 12$ (giờ)
+```","$F = 2 - \sqrt{3} + \sqrt{3}$  
+$F = 2$  
+Bài 4  
+Thời gian vòi chảy một mình là đầy bể là: $x$  
+ĐK $x > 12$ (giờ)  
+$\frac{1}{x}$  
+$\frac{1}{y}$  
+ĐK $y > 12$ (giờ)",3067,88
+Normal20_part2.jpeg,"Trong 1 giờ vòi 1 chảy được $\frac{1}{x}$ (bể)  
+1 vòi 1 chảy được $\frac{1}{y}$ (bể)  
+
+Hai vòi chảy vào 1 bể trong 4 giờ được  
+$4 \left(\frac{1}{x} + \frac{1}{y}\right) = \frac{4}{x} + \frac{4}{y}$","Trong 1 giờ vòi 1 chảy được $\frac{1}{x}$ (bể)  
+vòi 2 chảy được $\frac{1}{y}$ (bể)
+
+Hai vòi chảy vào 1 bể trong 4 giờ được  
+$4(\frac{1}{x} + \frac{1}{y}) = \frac{4}{x} + \frac{4}{y}$",3113,96
+Normal20_part3.jpeg,"Với 1 chảy bếp trong 1<x<2 giờ được . $\frac{18}{x}$ bế.  
+
+Ta có pt:  
+$\begin{cases} 
+\frac{1}{x} + \frac{1}{y} = \frac{1}{2} \\ 
+\frac{18}{x} + \frac{4}{y} = 1 
+\end{cases} \Rightarrow \frac{18}{x} + \frac{4}{y} = 1$  
+
+$\Rightarrow x = 2, y = 28$ (thỏa mãn điều kiện)  
+
+Vậy thời gian với 1 chảy một mình đầy bể là 2 giờ và với 2 là 28 giờ.","Với 1 chảy tiếp trong 14 giờ được: $\frac{14}{x}$ bể.  
+Ta có pt:  
+$$\begin{cases} \frac{1}{x} + \frac{1}{y} = \frac{1}{12} \\ \frac{18}{x} + \frac{4}{y} + \frac{14}{x} = 1 \end{cases} \Rightarrow \frac{18}{x} + \frac{4}{y} = 1$$  
+$\Rightarrow x = 21$, $y = 28$ (Thỏa mãn điều kiện)  
+Vậy thời gian vòi 1 chảy một mình đầy bể  
+là 21 giờ và vòi 2 là 28 giờ.",3020,160
+Normal21_bottom.jpeg,"```markdown
+$AC^2 = 12^2 + 20^2$
+
+$AC^2 = 4\sqrt{34} \approx 23,3 cm.$
+```","$$AC^2 = 12^2 + 20^2$$
+$$AC^2 = \sqrt{484} \approx 22,3 cm.$$",1869,40
+Normal21_top.jpeg,"Xét $\triangle ABC$ vuông tại $A$ có áp dụng định lý Pythagore  
+$AC^2 = AB^2 + BC^2$","Xét $\triangle ABC$ vuông tại $A$ áp dụng định lí Pythagore
+$BC^2 = AB^2 + AC^2$",1869,35
+Normal22_part1.jpg,"```markdown
+VD3:
+
+A: trên  
+C: ngoài  
+B: trong  
+
+* Chú ý: (+) tâm của đtg, trên ngoài tiếp  
+tâm giác là giao của 3 đtg, trung ương  
++ tâm của đtg trên nội tiếp  
+tiếp A là tâm của giao của 3 đtg P/g
+```","VD3:
+$$
+\begin{array}{l}
+A: \text { trên } \\
+C: \text { ngoài } \\
+B: \text { trong }
+\end{array}
+$$
+\* Chú ý: +) tâm của đt trên ngoài tiếp
+tam giác là giao của 3 đt trung
++) tâm của đt trên nội tiếp của
+tiếp $\Delta$ là tâm của giao của 3 đt p/g",3067,74
+Normal22_part2.jpg,"```markdown
+Câu 4  
+Xét $\triangle DBC$ vuông tại $C$ có  
+$DB^2 = BC^2 + DC^2$  
+$DB = \sqrt{a^2 + a^2} = \sqrt{2a^2} = a\sqrt{2}$  
+$R = OB = OD = \frac{DB}{2} = \frac{a\sqrt{2}}{2}$  
+
+Câu 1  
+a) $x - 5 > 0$  
+b) $x + 5 < 0$  
+```","Câu 4
+Xét $\triangle DBC$ vuông tại $C$ có:
+$\Rightarrow DB^2 = BC^2 + DC^2$
+$\Rightarrow DB = \sqrt{a^2 + a^2} = \sqrt{2a^2} = a\sqrt{2}$
+$R = OB = OD = \frac{DB}{2} = \frac{a\sqrt{2}}{2}$
+
+Câu 1
+a) $x - 5 > 0$  
+$x > 5$
+b) $x + 5 < 0$  
+$x < -5$",2594,126
+Normal22_part3.jpg,"```markdown
+c)  -2x - 6 > 0  
+    -2x > 6  
+    x < -3  
+
+Câu 2  
+a)  3x + 2 > 2x + 3  
+    3x - 2x > -2 + 3  
+    x > 1  
+```","c) $-2x - 6 > 0$
+$-2x > 6$
+$x < -3$
+
+Câu 2
+a) $3x + 2 > 2x + 3$
+$3x - 2x > -2 + 3$
+$x > 1$",3054,74
+Normal23_part1.jpeg,"```markdown
+Bài 5:  
+a) Thay $x = a$ thì $G(a) = \frac{25^a}{25^a + 5}$  
+
+Thay $x = b$ thì $G(b) = \frac{25^b}{25^b + 5}$  
+
+$\Rightarrow G(a) + G(b) = \frac{25^a}{25^a + 5} + \frac{25^b}{25^b + 5}$  
+
+$= 25^a \cdot \frac{25^b + 5}{25^a + 5} + 25^b \cdot \frac{25^a + 5}{25^b + 5}$
+```","Bài 5
+a) Thay $x=a$ thì $G(a) = \frac{25^a}{25^a+5}$
+Thay $x=b$ thì $G(b) = \frac{25^b}{25^b+5}$
+$\Rightarrow G(a)+G(b) = \frac{25^a}{25^a+5} + \frac{25^b}{25^b+5}$
+$= 25^a . (25^b+5) + 25^b (25^a+5)$",3074,161
+Normal23_part2.jpeg,"$$
+= 25a^3 + 5b^3 + 5(25a^2 + 25b^2) + 25a + 5.25b
+$$
+
+$$
+25a^3 + 25b + 5.25a^3 + 5.25b + 25
+$$
+
+$$
+= 25a^3 + b + 5(25a^3 + 25b) + 25a + b, \quad a + b = 1
+$$
+
+$$
+25a + b + 5(25a^3 + 25b) + 25a + b
+$$
+
+$$
+= 1.
+$$
+
+b) Nếu $a + b = 1$ thì $p(a) + F(b) = 1$.
+
+Có $a + b = 1$ thì $b = 1 - a$.
+
+$$
+F(b) = \frac{b^3}{3b^2 - 3b + 1} = \frac{(1 - a)^3}{3(1 - a)^2 - 3(1 - a) + 1}
+$$
+
+$$
+= \frac{(1 - a)^3}{3(1 - a)^2 - 3(1 - a) + 1}
+$$","$$
+- 25^a . 25^b + 5.25^a + 25^b + 25
+$$
+$$
+= 25^a 25^b + 5.25^a + 5.25^b + 25
+$$
+$$
+= 25^{a+b} + 5(25^a + 25^b) + 25^{a+b}
+$$
+$$
+= 25^{a+b} + 5(25^a + 25^b) + 25^{a+b} , a+b=1
+$$
+$$
+= 1
+$$
+b) Nếu $a+b=1$ thì $F(a) + F(b) = 1$
+Có $a+b=1$ thì $b=1-a$
+$$
+F(b) = \frac{b^3}{3b^2 - 3b + 1} = \frac{(1-a)^3}{3(1-a)^2 - 3(1-a) + 1} - \frac{a^3}{3a^2 - 3a + 1}
+$$
+$$
+= \frac{(1-a)^3}{3(1-a)^2 - 3(1-a) + 1}
+$$",2996,283
+Normal23_part3.jpeg,"```markdown
+Áp dụng tính chất  
+$\frac{1}{2020} + \frac{2019}{2020} = 1$ nên $f\left(\frac{1}{2020}\right) + f\left(\frac{2019}{2020}\right) = 1$  
+
+$\frac{2}{2020} + \frac{2018}{2020} = 1$ nên $f\left(\frac{2}{2020}\right) + f\left(\frac{2018}{2020}\right) = 1$
+```","$$ \Rightarrow F(a) + F(b) - a^3 + (1-a)^3 \quad a^3 - (a-1)^3 $$
+$$ = a^3 - (a^3 - 3a^2 + 3a - 1) \quad a^3 - a^3 + 3a^2 - 3a + 1 $$
+$$ 3a^2 - 3a + 1 \quad 3a^2 - 3a + 1 $$
+Áp dụng:
+$$ \frac{1}{2020} + \frac{2019}{2020} = 1 \text{ nên } F\left(\frac{1}{2020}\right) + F\left(\frac{2019}{2020}\right) = 1 $$
+$$ \frac{2}{2020} + \frac{2018}{2020} = 1 \text{ nên } F\left(\frac{2}{2020}\right) + F\left(\frac{2018}{2020}\right) = 1 $$",3067,123
+Normal28_bottom.jpg,"```markdown
+BD = tan 58,7 . 2,5 ≈ 4,1 (cm)
+```","$$ BD = \tan 58^\circ . 2,5 \approx 4,1 (cm) $$",2905,25
+Normal28_top.jpg,"```markdown
+tanBAD = $\dfrac{BD}{AB}$  
+
+tan 58,7° = $\dfrac{BD}{AB}$
+```","$$tan20$$
+$$tanBAD = \frac{BD}{AB}$$
+$$tan58,70 = \frac{BD}{AB}$$",2180,32
+Normal29_part1.jpg,"```markdown
+Bài 2  
+Thay $x=1$, $y=2$ vào hpt  
+$\begin{cases} 
+x - y = 1 \\ 
+x + y = 3 
+\end{cases}$  
+được  
+$\begin{cases} 
+1 - 2 = -1 \neq 1 \\ 
+1 + 2 = 3 = 3 
+\end{cases}$
+```","Bài 2
+Thay $x=1, y=2$ vào hpt $\begin{cases} x-y=1 \\ x+y=3 \end{cases}$ được
+$\begin{cases} 1-2=-1 \ne 1 \\ 1+2=3 \end{cases}$",3074,91
+Normal29_part2.jpg,"Vậy cặp số (1; 2) ko phải là nghiệm của hệ pt  
+
+Thay $x=2$, $y=1$ vào hệ pt  
+$\begin{cases} 
+x - y = 1 \\ 
+2xy = 3 
+\end{cases}$  
+
+$\begin{cases} 
+2 - 1 = 1 = 1 \\ 
+2 + 1 = 3 \neq 3 
+\end{cases}$  
+
+Vậy cặp số (2; 1) là nghiệm của hệ pt  
+
+Bài 2  
+$F = \dfrac{\cos 60^\circ}{1 + \sin 60^\circ} + \dfrac{1}{\tan 30^\circ}$","Vậy cặp số $(1;2)$ ko phải là nghiệm  
+của hpt  
+Thay $x=2; y=1$ vào hpt $\begin{cases} x-y=1 \\ 2x+y=3 \end{cases}$ được  
+$\begin{cases} 2-1=1 \\ 2+1=3 \end{cases}$  
+Vậy cặp số $(2;1)$ là nghiệm của hpt  
+
+Bài 3  
+$F = \frac{\cos 60^\circ}{\pi \sin 60^\circ} + \frac{1}{\tan 30^\circ}$",3074,155
+Normal29_part3.jpg,"```markdown
+$F = \frac{\frac{1}{2}}{1 + \frac{\sqrt{3}}{2}} + \frac{1}{\frac{\sqrt{3}}{3}}$
+```",$$F = \frac{\frac{1}{2}}{1 + \frac{\sqrt{3}}{2}} + \frac{\frac{1}{\sqrt{3}}}{3}$$,3030,46
+Normal2_part1.jpg,"```markdown
+a) sắp xếp theo thứ tự Lớn đến bé: 1984, 1978, 1952, 1942  
+
+b) sắp xếp theo thứ tự Lớn đến bé: 1245 2001 1425 002 5451, 5236  
+
+Bài 7 5  
+
+Lập nên mua mấy sơ mi ở An Phước để có giá rẻ  
+
+Bài 1  
+
+a) 24563 - 17005 = 7558  
+
+b) 624368 - 547214 = 83154  
+
+c) 745059 - 5124 + 224 = 739930 + 224 = 740154  
+
+d) 2175006 - 59048 + 1924 = 2115958 + 1924 = 2117782  
+```","Thứ ngày
+a) sắp xếp theo thứ tự Lớn đến bé: $1984, 1978, 1952$
+$1942$
+b) sắp xếp theo thứ tự Lớn đến bé: $12952001, 1425002$
+$5451, 5256$
+Bài $X5$
+Lại nên mua mầm sơ mi ở An Phước để có giá rẻ
+Bài $1$
+a) $24563 - 17005 = 7558$
+b) $629368 - 541214 = 83159$
+c) $745059 - 5124 + 224 = 739930 + 224 = 740154$
+d) $2175006 - 59048 + 1924 = 2115958 + 1924 = 2117882$",3067,180
+Normal2_part2.jpg,"```markdown
+Bài 2  
+
+a) 5 + x = 320  
+x = 148 - 25  
+x = 375  
+
+b) x + 25 = 148  
+x = 148 - 25  
+x = 123  
+
+c) 457 + (x - 218) = 876  
+x - 218 = 876 - 451  
+x - 218 = 425  
+x = 425 + 218  
+x = 643  
+
+d) (315 - x) + 264 = 327  
+315 - x = 327 - 264  
+315 - x = 63  
+```","Bài 2
+a) $5 + x = 320$
+$x = 148 - 25$
+$x = 375$
+
+b) $x + 25 = 148$
+$x = 148 - 25$
+$x = 123$
+
+c) $457 + (x - 218) = 876$
+$x - 218 = 876 - 451$
+$x - 218 = 425$
+$x = 425 + 218$
+$x = 643$
+
+d) $(315 - x) + 264 = 327$
+$315 - x = 327 - 264$
+$315 - x = 63$",2905,133
+Normal2_part3.jpg,"```markdown
+$x = 315 - 63$  
+$y = 252$  
+
+Bài 3  
+a) (117 + 123) + (68 + 32) = 140 + 100 = 240  
+b) (1027 - 27) + 3005 = 1000 + 3005 = 4005  
+c) (571 + 129) + (216 + 124) = 700 + 340 = 1040  
+d) (2228 - 2287) + (1905 + 905) = 2000 + 1000 = 3000  
+
+Bài 4  
+
+Bài giải  
+Số trẻ sinh năm 2021 là  
+29 392 - 5307 = 34085 (trẻ)
+```","$X = 315 - 63$
+$Y = 252$
+
+Bài 3
+a) $(117 + 23) + (68 + 32) = 740 + 700 = 240$
+b) $(1027 - 27) + 3005 = 1000 + 3005 = 4005$
+c) $(571 + 129) + (216 + 124) = 700 + 340 = 1040$
+d) $(2228 - 228) + (1905 - 905) = 2000 + 1000 = 3000$
+
+Bài 4
+
+Bài giải
+Số trẻ sinh năm 2021 là
+$39392 - 5307 = 34085$ (trẻ)",3054,167
+Normal34_part1.jpg,"```markdown
+Bài 7  
+
+Giải  
+
+a) Hàm số  K theo t  là  
+
+$K = 300000t - 3000t^2$
+```","Bài 7
+Giải
+a) Hàm số K theo t là
+$K = 300000 + -300000$",3030,39
+Normal34_part2.jpg,"Để nhà may thu hồi vốn ban đầu thì  
+k = 0, ta thay vào hàm số trên được  
+$0 = 300000t - 3000000$  
+$\Rightarrow t = 100$  
+Vậy cần bán được 100 chiếc áo để thu hồi được vốn.  
+
+a) Để may lời được 6000000 đồng thì cần  
+thay k = 6000000 vào hàm số trên  
+$6000000 = 300000t - 3000000$  
+$300000t = 6000000 + 3000000$  
+$300000t = 9000000$","Để nhà máy thu hồi vốn ban đầu thì
+$K=0$ , ta thay vào hàm số trên đc
+$0=300000t-30000000$
+
+$\Rightarrow t=100$
+Vậy cần bán đc 100 chiếc áo để thu
+hồi đc vốn
+c) Để may lời đc 6000000 đồng thì cần
+Thay $K=6000000$ vào hàm số trên
+$6000000=300000t-30000000$
+$300000t=6000000+30000000$
+$300000t=36000000$",3067,135
+Normal34_part3.jpg,"+ = 120 (chiếc áo)  
+Vậy cần bán được 120 chiếc áo để lời được 6000000 đồng","$$+=120\text{ (chiếc áo)}$$
+Vậy cần bán được $120$ chiếc áo để lời
+được $6000000$ đồng",3030,27
+Normal35_bottom.jpg,"```markdown
+tan A = $\dfrac{BC}{AB}$ = $\dfrac{2}{2,5}$ = 0,8  
+
+$\Rightarrow \widehat{BAC} \approx 38,66^\circ \approx 38,7^\circ$  
+
+Ta có  
+$\widehat{BAO} = \widehat{BAC} + \widehat{CAO} = 38,7^\circ + 20^\circ \approx 58,7^\circ$  
+
+Xét $\triangle ABD$ vuông tại B có
+```","$tan\hat{A} = \frac{BC}{AB} = \frac{2}{2,5} = 0,8$
+
+$\Rightarrow \widehat{BAC} \approx 38,7^\circ$
+
+Ta có
+$\widehat{BAO} = \widehat{BAC} + \widehat{CAD} = 38,7^\circ + 20^\circ \approx 58,7^\circ$
+Xét $\triangle ABD$ vuông tại $B$ có",2594,118
+Normal35_top.jpg,"```markdown
+Bài 8  
+Giải  
+Xét $\triangle ABC$ tại B có  
+```","Bài 8
+Giải
+Xét $\triangle ABC$ vuông tại $B$ có:",2491,22
+Normal39_part1.jpg,"```markdown
+Bài 4:
+```",Bài 4:,3029,9
+Normal39_part2.jpg,"```markdown
+Bài 5:  
+Gọi $x, y, U$ sẽ sản phẩm theo kế hoạch  
+```","Bài 5:
+Gọi $x, y$ là số sản phẩm theo kế hoạch",2180,26
+Normal39_part3.jpg,"```
+của sản phẩm : 3c + y = 300 (1)  
+Trên thực tế : 15% x + 10% y = 336 (2)  
+Ta có : x + y
+```","của 2 sản phẩm: $x + y = 300$ (1)
+Trên thực tế: $15\%x + y10\%y = 336$ (2)
+Ta có: $x + y$",3067,49
+Normal3_bottom.jpg,"b)  $R = \{1, 2, 3, 4, 5, 6\}$  
+
+c)  $C = \{5, 10, 15, 20, 25, 30, 35, 40, 45, 50\}$  
+
+Bài 5  
+
+a)  $M = \{6, 7, 8, 9, 10, 11\}$  
+
+b)  $Q = \{14, 16, 18, 20\}$  
+
+Bài 1  
+
+d)  $2503 = 2000 + 500 + 3$","b) $R = \{1, 2, 3, 4, 5, 6\}$
+c) $C = \{5, 10, 15, 20, 25, 30, 35, 40, 45, 50\}$
+Bài 3
+a) $M = \{6, 7, 8, 9, 10, 11\}$
+b) $Q = \{14, 16, 18, 20\}$
+Bài 4
+d) $2503 = 2000 + 500 + 3$",2996,142
+Normal3_top.jpg,"```markdown
+Bài 2  
+a) A = { Xuân, Hạ, Thu, Đông }  
+```","Thứ  ngày
+Bvn
+Bài 2
+a) $A = \{ \text{Xuân, Hạ, thu, Đông} \}$",3009,25
+Normal40_part1.jpeg,"```markdown
+b) $x = 2023$ thì $x + 1 = 2024$  
+$f(2023) = x^4 - (x + 1) \cdot x^8 +$  
+
+2a):  
+$N - (3x^2 - 4xy) = 5x^2 + 7xy - 2y^2$  
+$N = (5x^2 + 7xy - 2y^2) + (3x^2 - 4xy)$  
+$N = (5x^2 + 3x^2) + (7xy - 4xy) - 2y^2$  
+```","b) $x = 2023$ thì $x+1 = 2024$
+$f(2023) = x^4 - (x+1)x^8 +$
+b)
+2a):
+$N - (3x^2 - 4xy) = 5x^2 + 7xy - 2y^2$
+$N = (5x^2 + 7xy - 2y^2) + (3x^2 - 4xy)$
+$N = (5x^2 + 3x^2) + (7xy - 4xy) - 2y^2$",3067,148
+Normal40_part2.jpeg,"```markdown
+N = 8x^2 + 3xy - 2y^2  
+
+Vậy N = 8x^2 + 3xy - 2y^2.  
+
+b)  CĐ (x - 3)^2 + (2y + 6) ≤ 0 ∀ x  
+
+⇒ (x - 3)^2 + (2y + 6) ≤ 0 ∀ y  
+
+⇒ (x - 3)^2 + (2y + 6) ≤ 0 ∀ x, y  
+
+⇒ (x - 3)^2 + (2y + 6) = 0  
+```","$$N=8x^2+3xy-2y^2$$
+Vậy $N=8x^2+3xy-2y^2$.
+b) Ta có $(x-3)^{2020}+(2y+6)^{2022}\le0\forall x,y$
+$$\Rightarrow(x-3)^{2020}+(2y+6)^{2022}\le0\forall x,y$$
+Mà $(x-3)^{2020}+(2y+6)^{2022}\ge0(gt)$
+$$\Rightarrow(x-3)^{2020}+(2y+6)^{2022}=0$$",3025,138
+Normal40_part3.jpeg,"```markdown
+Dấu "" = "" xảy ra khi:  
+$\begin{cases} 
+x - 3 = 0 \\ 
+2y + 6 = 0 
+\end{cases}$  
+$\begin{cases} 
+x = 3 \\ 
+2y = -6 
+\end{cases}$  
+$\begin{cases} 
+x = 3 \\ 
+y = -3 
+\end{cases}$
+```","lâu"" = ""xảy ra khi: $ \begin{cases} x-3=0 \\ 2y+6=0 \end{cases} $
+$ \begin{cases} x=3 \\ 2y=-6 \end{cases} $
+$ \begin{cases} x=3 \\ y=-3 \end{cases} $",2996,91
+Normal4_part1.jpg,"```markdown
+Bài 2  
+a) A = { Xuân, Hạ, thu, Đông }  
+b) R = { 1, 2, 3, 4, 5, 6 }  
+c) C = { 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 }  
+
+Bài 3  
+a) M = { 6, 7, 8, 9, 10, 11 }  
+b) Q = { 14, 16, 18, 20 }  
+
+Bài 7
+```","BKN
+Bài 2
+a) $A = \{Xuan, Ha, thu, Đông\}$
+b) $R = \{1, 2, 3, 4, 5, 6\}$
+c) $C = \{5, 10, 15, 20, 25, 30, 35, 40, 45, 50\}$
+Bài 3
+a) $M = \{6, 7, 8, 9, 10, 11\}$
+b) $Q = \{14, 16, 18, 20\}$
+Bài 7",3113,137
+Normal4_part2.jpg,"```markdown
+d) 2503 = 2000 + 500 + 3  
+b) 100005 = 100000 + 5  
+c) 625043 = 600000 + 20000 + 5000 + 40 + 3  
+d) 1200705 = 1000000 + 200000 + 700 + 5  
+
+Bài 2  
+a) 26 là XVI  
+b) 25 là XXV  
+c) 29 là XXIX  
+d) 17 là XVII  
+
+Bài 3  
+a) Các số có 4 chữ số khác nhau là: 1023, 1052, 7203, 1230, 1302  
+b) Số lớn nhất = 1230  
+   Số bé nhất = 1023  
+
+Bài 2  
+a) Phần tử a là: 22, 23, 24, 25  
+   chuyển sang số La mã: XXI, XXIII, XXIV, XXV  
+```","d) $2503 = 2000 + 500 + 3$
+b) $100005 = 100000 + 5$
+c) $625043 = 600000 + 20000 + 5000 + 40 + 3$
+d) $1200705 = 1000000 + 200000 + 700 + 5$
+Bài 2
+a) $16$ là $XVI$
+b) $25$ là $XXV$
+c) $29$ là $XXIX$
+d) $17$ là $XVII$
+Bài 3
+a) Các số có $4$ chữ số khác nhau là: $1023, 1032,$
+$1203, 1230, 1302$
+b) Số lớn nhất = $1230$
+Số bé nhất = $1023$
+Bài 2
+a) Phân tử là: $22, 23, 24, 25$
+chuyển sang số La mã: $XXII, XXIII, XXIV, XXV$",3054,216
+Normal4_part3.jpg,"```markdown
+b) Phần tử B là: 1, 2, 3, 4, 5  
+chuyển sang số La Mã: I, II, III, IV, V  
+
+Bài 3
+```","b) Phần tử B là: $1,2,3,4,5$
+Chuyển sang số La Mã: $I, II, III, IV, V$
+Bài 3",3113,51
+Normal5_bottom.jpg,"```markdown
+Bài 5  
+Lập bảng mua mẫu số mì ở An Phước để có giá rẻ  
+
+Bài 1  
+a) 24563 - 17005 = 7558  
+
+b) 624368 - 547214 = 83154  
+
+c) 745054 - 5124 + 224 = 739930 + 224 = 740154  
+```","Bài X 5
+Lan bên mua mẫu sơ mi ở An Phước để có giá rẻ
+Bài 1
+a) $24563 - 17005 = 7558$
+b) $629368 - 541214 = 83759$
+c) $795059 - 5124 + 224 = 739930$",2698,83
+Normal5_top.jpg,"```markdown
+a) sắp xếp theo thứ tự Lớn đến bé: 1984, 1978, 1952, 1942  
+
+b) sắp xếp theo thứ tự Lớn đến bé: 1245200, 1425002, 54151, 5236  
+```","Thứ  ngày  .  .
+a) Sắp xếp theo thứ tự Lớn đến bé: 1984, 1978, 1952
+1942
+b) Sắp xếp theo thứ tự Lớn đến bé: 1295, 2001, 1425002
+5451, 5236",2491,68
+Normal7_part1.jpg,"```markdown
+Ta có  
+$$2 - \frac{x-2}{x^2} = \frac{x^2}{x^2} - \frac{16}{4}$$
+```","Ta có:  
+$\frac{x+2}{x+2} - \frac{x-2}{x-2} = \frac{x^2+16}{x^2-4}$",3030,41
+Normal7_part2.jpg,"$$(x+2)(x+2) - (x-2)(x-2) = \frac{x^2}{(x-2)(x+2)} - \frac{116}{(x-2)(x+2)}$$
+
+$$(x+2)(x+2) - (x-2)(x-2) = x^2 - 116$$
+
+$$x^2 + 2x + 2x + 4 - (x^2 - 2x - 2x + 4) = (6x + 4)(x - 1)$$
+
+$$x^2 + 2x + 2x + 4 - x^2 + 2x + 2x - 4 = 2x^2 - 4x + 14x - 1$$
+
+$$x^2 + 2x + 2x - x^2 + 2x + 2x - x^2 + 4x - 4x = -4 + 4 - 4$$
+
+$$x^2 + 8x = -24 - 16$$
+
+$$x^2 - 8x + 16 = 0$$
+
+$$(x - 4)^2 = 0$$
+
+$$(x - 4)(x - 4) = 0$$","$$ \frac{x}{x+2} + \frac{x}{x+2} $$
+$$ (x+2)(x+2) - \frac{(x-2)(x-2)}{(x+2)(x+2)} = \frac{x^2+16}{(x-2)(x+2)} $$
+$$ (x+2)(x+2) - (x-2)(x-2) = x^2+16 $$
+$$ x^2+2x+2x+4 - (x^2-2x-2x+4) = x^2+16 $$
+$$ x^2+2x+2x+4 - x^2+2x+2x-4 = x^2+16 $$
+$$ x^2+2x+2x-x^2+2x+2x = x^2+16 $$
+$$ 8x = x^2+16 $$
+$$ x^2-8x+16 = 0 $$
+$$ (x-4)^2 = 0 $$
+$$ (x-4)(x-4) = 0 $$",2983,286
+Normal7_part3.jpg,"$x \neq 4 = 0$ hoặc $x + 4 = 0$  
+$x = -4$ hoặc $x = -4$ (nhận)  
+
+Vậy pt có 1 nghiệm là $x = -4$","$x \ne 4 \ne 0$ hoặc $x \ne 4 = 0$
+$x = 4$ hoặc $x = 4$ (nhận)
+Vậy pt có 1 nghiệm là $x = 4$",3030,51

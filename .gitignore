@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.DS_Store
+.venv/
+.env
+wizdom.json
+
+# App outputs (keep comparison_results.json explicitly if needed)
+openai_ocr_results/
+review_images/
+
+# OS/editor
+Thumbs.db
+.vscode/
+.idea/

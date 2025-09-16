@@ -1,0 +1,4 @@
+﻿Data/cut_images_third/*.png filter=lfs diff=lfs merge=lfs -text
+Data/cut_images_third/*.jpg filter=lfs diff=lfs merge=lfs -text
+Data/cut_images_third/*.jpeg filter=lfs diff=lfs merge=lfs -text
+Data/cut_images_third/*.png filter=lfs diff=lfs merge=lfs -text
